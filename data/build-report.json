@@ -1,16 +1,16 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "sources": {
-    "github": "2026-11-30",
-    "repos": "2026-11-30",
-    "languages": "2026-11-30",
-    "followers": "2026-11-30",
-    "following": "2026-11-30",
-    "starred": "2026-11-30",
-    "games": "2026-11-29",
-    "anime": "2026-11-29",
-    "calendar": "2026-11-30",
-    "characters": "2026-11-30"
+    "github": "2026-12-01",
+    "repos": "2026-12-01",
+    "languages": "2026-12-01",
+    "followers": "2026-12-01",
+    "following": "2026-12-01",
+    "starred": "2026-12-01",
+    "games": "2026-12-01",
+    "anime": "2026-12-01",
+    "calendar": "2026-12-01",
+    "characters": "2026-12-01"
   },
   "favorites": 7,
   "playing": 6,
@@ -22,8 +22,5 @@
     "wantPlay": 6,
     "wantWatch": 1
   },
-  "warnings": [
-    "games: cached snapshot retained; HTTP 502: https://api.bgm.tv/v0/users/722867/collections?subject_type=4&limit=100&offset=0",
-    "anime: cached snapshot retained; HTTP 502: https://api.bgm.tv/v0/users/722867/collections?subject_type=2&limit=100&offset=0"
-  ]
+  "warnings": []
 }
