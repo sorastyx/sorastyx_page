@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-05",
+  "fetchedAt": "2026-12-06",
   "sources": {
-    "github": "2026-12-05",
-    "repos": "2026-12-05",
-    "languages": "2026-12-05",
-    "followers": "2026-12-05",
-    "following": "2026-12-05",
-    "starred": "2026-12-05",
+    "github": "2026-12-06",
+    "repos": "2026-12-06",
+    "languages": "2026-12-06",
+    "followers": "2026-12-06",
+    "following": "2026-12-06",
+    "starred": "2026-12-06",
     "games": "2026-12-05",
-    "anime": "2026-12-05",
-    "calendar": "2026-12-05",
-    "characters": "2026-12-05"
+    "anime": "2026-12-06",
+    "calendar": "2026-12-06",
+    "characters": "2026-12-06"
   },
   "github": {
     "login": "sorastyx",
@@ -789,13 +789,13 @@
       "deployments_url": "https://api.github.com/repos/sorastyx/sorastyx/deployments",
       "created_at": "2026-10-05T14:16:15Z",
       "updated_at": "2026-11-12T03:56:31Z",
-      "pushed_at": "2026-12-04T11:02:10Z",
+      "pushed_at": "2026-12-05T03:38:27Z",
       "git_url": "git://github.com/sorastyx/sorastyx.git",
       "ssh_url": "git@github.com:sorastyx/sorastyx.git",
       "clone_url": "https://github.com/sorastyx/sorastyx.git",
       "svn_url": "https://github.com/sorastyx/sorastyx",
       "homepage": null,
-      "size": 63899,
+      "size": 64411,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "JavaScript",
@@ -1009,13 +1009,13 @@
       "deployments_url": "https://api.github.com/repos/sorastyx/sorastyx_page/deployments",
       "created_at": "2026-10-05T13:09:17Z",
       "updated_at": "2026-11-12T03:56:25Z",
-      "pushed_at": "2026-12-04T11:01:48Z",
+      "pushed_at": "2026-12-05T03:37:47Z",
       "git_url": "git://github.com/sorastyx/sorastyx_page.git",
       "ssh_url": "git@github.com:sorastyx/sorastyx_page.git",
       "clone_url": "https://github.com/sorastyx/sorastyx_page.git",
       "svn_url": "https://github.com/sorastyx/sorastyx_page",
       "homepage": null,
-      "size": 66715,
+      "size": 67225,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "JavaScript",
@@ -1848,6 +1848,129 @@
   ],
   "starred": [
     {
+      "id": 1389415660,
+      "node_id": "R_kgDOUtDM7A",
+      "name": "jinmanji-app",
+      "full_name": "jinmanji/jinmanji-app",
+      "private": false,
+      "owner": {
+        "login": "jinmanji",
+        "id": 323097162,
+        "node_id": "U_kgDOE0ISSg",
+        "avatar_url": "https://avatars.githubusercontent.com/u/323097162?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/jinmanji",
+        "html_url": "https://github.com/jinmanji",
+        "followers_url": "https://api.github.com/users/jinmanji/followers",
+        "following_url": "https://api.github.com/users/jinmanji/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jinmanji/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/jinmanji/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jinmanji/subscriptions",
+        "organizations_url": "https://api.github.com/users/jinmanji/orgs",
+        "repos_url": "https://api.github.com/users/jinmanji/repos",
+        "events_url": "https://api.github.com/users/jinmanji/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/jinmanji/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/jinmanji/jinmanji-app",
+      "description": "禁漫姬 - 更好的 Android 禁漫客户端",
+      "fork": false,
+      "url": "https://api.github.com/repos/jinmanji/jinmanji-app",
+      "forks_url": "https://api.github.com/repos/jinmanji/jinmanji-app/forks",
+      "keys_url": "https://api.github.com/repos/jinmanji/jinmanji-app/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/jinmanji/jinmanji-app/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/jinmanji/jinmanji-app/teams",
+      "hooks_url": "https://api.github.com/repos/jinmanji/jinmanji-app/hooks",
+      "issue_events_url": "https://api.github.com/repos/jinmanji/jinmanji-app/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/jinmanji/jinmanji-app/events",
+      "assignees_url": "https://api.github.com/repos/jinmanji/jinmanji-app/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/jinmanji/jinmanji-app/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/jinmanji/jinmanji-app/tags",
+      "blobs_url": "https://api.github.com/repos/jinmanji/jinmanji-app/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/jinmanji/jinmanji-app/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/jinmanji/jinmanji-app/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/jinmanji/jinmanji-app/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/jinmanji/jinmanji-app/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/jinmanji/jinmanji-app/languages",
+      "stargazers_url": "https://api.github.com/repos/jinmanji/jinmanji-app/stargazers",
+      "contributors_url": "https://api.github.com/repos/jinmanji/jinmanji-app/contributors",
+      "subscribers_url": "https://api.github.com/repos/jinmanji/jinmanji-app/subscribers",
+      "subscription_url": "https://api.github.com/repos/jinmanji/jinmanji-app/subscription",
+      "commits_url": "https://api.github.com/repos/jinmanji/jinmanji-app/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/jinmanji/jinmanji-app/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/jinmanji/jinmanji-app/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/jinmanji/jinmanji-app/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/jinmanji/jinmanji-app/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/jinmanji/jinmanji-app/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/jinmanji/jinmanji-app/merges",
+      "archive_url": "https://api.github.com/repos/jinmanji/jinmanji-app/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/jinmanji/jinmanji-app/downloads",
+      "issues_url": "https://api.github.com/repos/jinmanji/jinmanji-app/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/jinmanji/jinmanji-app/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/jinmanji/jinmanji-app/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/jinmanji/jinmanji-app/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/jinmanji/jinmanji-app/labels{/name}",
+      "releases_url": "https://api.github.com/repos/jinmanji/jinmanji-app/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/jinmanji/jinmanji-app/deployments",
+      "created_at": "2026-09-26T15:21:02Z",
+      "updated_at": "2026-12-06T01:09:21Z",
+      "pushed_at": "2026-09-29T10:57:41Z",
+      "git_url": "git://github.com/jinmanji/jinmanji-app.git",
+      "ssh_url": "git@github.com:jinmanji/jinmanji-app.git",
+      "clone_url": "https://github.com/jinmanji/jinmanji-app.git",
+      "svn_url": "https://github.com/jinmanji/jinmanji-app",
+      "homepage": "https://jinmanji.com",
+      "size": 27431,
+      "stargazers_count": 210,
+      "watchers_count": 210,
+      "language": "Kotlin",
+      "has_issues": true,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": true,
+      "has_pages": false,
+      "has_discussions": false,
+      "forks_count": 12,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 7,
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0",
+        "node_id": "MDc6TGljZW5zZTk="
+      },
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [
+        "18comic",
+        "18comic-vip",
+        "18comic3",
+        "jmcomic",
+        "jmcomic-downloader",
+        "jmcomic3"
+      ],
+      "visibility": "public",
+      "forks": 12,
+      "open_issues": 7,
+      "watchers": 210,
+      "default_branch": "main",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      }
+    },
+    {
       "id": 1470315111,
       "node_id": "R_kgDOV6M6Zw",
       "name": "PiuLink-Community",
@@ -1915,16 +2038,16 @@
       "releases_url": "https://api.github.com/repos/ATIpiu/PiuLink-Community/releases{/id}",
       "deployments_url": "https://api.github.com/repos/ATIpiu/PiuLink-Community/deployments",
       "created_at": "2026-11-24T14:53:43Z",
-      "updated_at": "2026-12-05T03:32:25Z",
-      "pushed_at": "2026-12-05T01:09:28Z",
+      "updated_at": "2026-12-06T02:17:39Z",
+      "pushed_at": "2026-12-06T02:56:06Z",
       "git_url": "git://github.com/ATIpiu/PiuLink-Community.git",
       "ssh_url": "git@github.com:ATIpiu/PiuLink-Community.git",
       "clone_url": "https://github.com/ATIpiu/PiuLink-Community.git",
       "svn_url": "https://github.com/ATIpiu/PiuLink-Community",
       "homepage": "https://blog.atipiu.org/piulink/",
-      "size": 58139,
-      "stargazers_count": 256,
-      "watchers_count": 256,
+      "size": 57741,
+      "stargazers_count": 261,
+      "watchers_count": 261,
       "language": "Rust",
       "has_issues": true,
       "has_projects": true,
@@ -1932,7 +2055,7 @@
       "has_wiki": true,
       "has_pages": true,
       "has_discussions": false,
-      "forks_count": 22,
+      "forks_count": 25,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
@@ -1951,9 +2074,9 @@
       "pull_request_creation_policy": "all",
       "topics": [],
       "visibility": "public",
-      "forks": 22,
+      "forks": 25,
       "open_issues": 10,
-      "watchers": 256,
+      "watchers": 261,
       "default_branch": "main",
       "permissions": {
         "admin": false,
@@ -2071,121 +2194,6 @@
       "open_issues": 0,
       "watchers": 30,
       "default_branch": "main",
-      "permissions": {
-        "admin": false,
-        "maintain": false,
-        "push": false,
-        "triage": false,
-        "pull": false
-      }
-    },
-    {
-      "id": 215272388,
-      "node_id": "MDEwOlJlcG9zaXRvcnkyMTUyNzIzODg=",
-      "name": "transformer",
-      "full_name": "hyunwoongko/transformer",
-      "private": false,
-      "owner": {
-        "login": "hyunwoongko",
-        "id": 38183241,
-        "node_id": "MDQ6VXNlcjM4MTgzMjQx",
-        "avatar_url": "https://avatars.githubusercontent.com/u/38183241?v=4",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/hyunwoongko",
-        "html_url": "https://github.com/hyunwoongko",
-        "followers_url": "https://api.github.com/users/hyunwoongko/followers",
-        "following_url": "https://api.github.com/users/hyunwoongko/following{/other_user}",
-        "gists_url": "https://api.github.com/users/hyunwoongko/gists{/gist_id}",
-        "starred_url": "https://api.github.com/users/hyunwoongko/starred{/owner}{/repo}",
-        "subscriptions_url": "https://api.github.com/users/hyunwoongko/subscriptions",
-        "organizations_url": "https://api.github.com/users/hyunwoongko/orgs",
-        "repos_url": "https://api.github.com/users/hyunwoongko/repos",
-        "events_url": "https://api.github.com/users/hyunwoongko/events{/privacy}",
-        "received_events_url": "https://api.github.com/users/hyunwoongko/received_events",
-        "type": "User",
-        "user_view_type": "public",
-        "site_admin": false
-      },
-      "html_url": "https://github.com/hyunwoongko/transformer",
-      "description": "Transformer: PyTorch Implementation of \"Attention Is All You Need\"",
-      "fork": false,
-      "url": "https://api.github.com/repos/hyunwoongko/transformer",
-      "forks_url": "https://api.github.com/repos/hyunwoongko/transformer/forks",
-      "keys_url": "https://api.github.com/repos/hyunwoongko/transformer/keys{/key_id}",
-      "collaborators_url": "https://api.github.com/repos/hyunwoongko/transformer/collaborators{/collaborator}",
-      "teams_url": "https://api.github.com/repos/hyunwoongko/transformer/teams",
-      "hooks_url": "https://api.github.com/repos/hyunwoongko/transformer/hooks",
-      "issue_events_url": "https://api.github.com/repos/hyunwoongko/transformer/issues/events{/number}",
-      "events_url": "https://api.github.com/repos/hyunwoongko/transformer/events",
-      "assignees_url": "https://api.github.com/repos/hyunwoongko/transformer/assignees{/user}",
-      "branches_url": "https://api.github.com/repos/hyunwoongko/transformer/branches{/branch}",
-      "tags_url": "https://api.github.com/repos/hyunwoongko/transformer/tags",
-      "blobs_url": "https://api.github.com/repos/hyunwoongko/transformer/git/blobs{/sha}",
-      "git_tags_url": "https://api.github.com/repos/hyunwoongko/transformer/git/tags{/sha}",
-      "git_refs_url": "https://api.github.com/repos/hyunwoongko/transformer/git/refs{/sha}",
-      "trees_url": "https://api.github.com/repos/hyunwoongko/transformer/git/trees{/sha}",
-      "statuses_url": "https://api.github.com/repos/hyunwoongko/transformer/statuses/{sha}",
-      "languages_url": "https://api.github.com/repos/hyunwoongko/transformer/languages",
-      "stargazers_url": "https://api.github.com/repos/hyunwoongko/transformer/stargazers",
-      "contributors_url": "https://api.github.com/repos/hyunwoongko/transformer/contributors",
-      "subscribers_url": "https://api.github.com/repos/hyunwoongko/transformer/subscribers",
-      "subscription_url": "https://api.github.com/repos/hyunwoongko/transformer/subscription",
-      "commits_url": "https://api.github.com/repos/hyunwoongko/transformer/commits{/sha}",
-      "git_commits_url": "https://api.github.com/repos/hyunwoongko/transformer/git/commits{/sha}",
-      "comments_url": "https://api.github.com/repos/hyunwoongko/transformer/comments{/number}",
-      "issue_comment_url": "https://api.github.com/repos/hyunwoongko/transformer/issues/comments{/number}",
-      "contents_url": "https://api.github.com/repos/hyunwoongko/transformer/contents/{+path}",
-      "compare_url": "https://api.github.com/repos/hyunwoongko/transformer/compare/{base}...{head}",
-      "merges_url": "https://api.github.com/repos/hyunwoongko/transformer/merges",
-      "archive_url": "https://api.github.com/repos/hyunwoongko/transformer/{archive_format}{/ref}",
-      "downloads_url": "https://api.github.com/repos/hyunwoongko/transformer/downloads",
-      "issues_url": "https://api.github.com/repos/hyunwoongko/transformer/issues{/number}",
-      "pulls_url": "https://api.github.com/repos/hyunwoongko/transformer/pulls{/number}",
-      "milestones_url": "https://api.github.com/repos/hyunwoongko/transformer/milestones{/number}",
-      "notifications_url": "https://api.github.com/repos/hyunwoongko/transformer/notifications{?since,all,participating}",
-      "labels_url": "https://api.github.com/repos/hyunwoongko/transformer/labels{/name}",
-      "releases_url": "https://api.github.com/repos/hyunwoongko/transformer/releases{/id}",
-      "deployments_url": "https://api.github.com/repos/hyunwoongko/transformer/deployments",
-      "created_at": "2019-10-15T10:36:00Z",
-      "updated_at": "2026-12-04T12:56:59Z",
-      "pushed_at": "2025-07-15T06:19:46Z",
-      "git_url": "git://github.com/hyunwoongko/transformer.git",
-      "ssh_url": "git@github.com:hyunwoongko/transformer.git",
-      "clone_url": "https://github.com/hyunwoongko/transformer.git",
-      "svn_url": "https://github.com/hyunwoongko/transformer",
-      "homepage": "",
-      "size": 2041,
-      "stargazers_count": 4685,
-      "watchers_count": 4685,
-      "language": "Python",
-      "has_issues": true,
-      "has_projects": true,
-      "has_downloads": false,
-      "has_wiki": true,
-      "has_pages": false,
-      "has_discussions": false,
-      "forks_count": 640,
-      "mirror_url": null,
-      "archived": false,
-      "disabled": false,
-      "open_issues_count": 18,
-      "license": null,
-      "allow_forking": true,
-      "is_template": false,
-      "web_commit_signoff_required": false,
-      "has_pull_requests": true,
-      "pull_request_creation_policy": "all",
-      "topics": [
-        "attention",
-        "dataset",
-        "pytorch",
-        "transformer"
-      ],
-      "visibility": "public",
-      "forks": 640,
-      "open_issues": 18,
-      "watchers": 4685,
-      "default_branch": "master",
       "permissions": {
         "admin": false,
         "maintain": false,
@@ -6922,12 +6930,12 @@
             {
               "name": "原创",
               "count": 459,
-              "total_count": 642818
+              "total_count": 643135
             },
             {
               "name": "2025年7月",
               "count": 350,
-              "total_count": 39622
+              "total_count": 39637
             },
             {
               "name": "柿本広大",
@@ -6937,17 +6945,17 @@
             {
               "name": "TV",
               "count": 274,
-              "total_count": 1461100
+              "total_count": 1461543
             },
             {
               "name": "音乐",
               "count": 240,
-              "total_count": 107071
+              "total_count": 107128
             },
             {
               "name": "2025",
               "count": 221,
-              "total_count": 75924
+              "total_count": 75946
             },
             {
               "name": "神椿",
@@ -6957,17 +6965,17 @@
             {
               "name": "日本",
               "count": 148,
-              "total_count": 323339
+              "total_count": 323633
             },
             {
               "name": "无法预测的命运之舞台",
               "count": 135,
-              "total_count": 11808
+              "total_count": 11816
             },
             {
               "name": "SMDE",
               "count": 122,
-              "total_count": 246
+              "total_count": 248
             }
           ],
           "score": 3,
@@ -6975,7 +6983,7 @@
           "id": 475032,
           "eps": 13,
           "volumes": 0,
-          "collection_total": 3832,
+          "collection_total": 3833,
           "rank": 10452
         },
         "subject_id": 475032,
@@ -7005,53 +7013,53 @@
           "tags": [
             {
               "name": "异世界",
-              "count": 1174,
-              "total_count": 278262
+              "count": 1175,
+              "total_count": 278545
             },
             {
               "name": "2026年7月",
-              "count": 841,
-              "total_count": 31107
+              "count": 843,
+              "total_count": 31109
             },
             {
               "name": "奇幻",
-              "count": 821,
-              "total_count": 500718
+              "count": 822,
+              "total_count": 501147
             },
             {
               "name": "WHITEFOX",
-              "count": 778,
-              "total_count": 34907
+              "count": 780,
+              "total_count": 34934
             },
             {
               "name": "战斗",
-              "count": 764,
-              "total_count": 498381
+              "count": 766,
+              "total_count": 498549
             },
             {
               "name": "TV",
-              "count": 705,
-              "total_count": 1461541
+              "count": 706,
+              "total_count": 1461908
             },
             {
               "name": "轻小说改",
               "count": 628,
-              "total_count": 514650
+              "total_count": 514972
             },
             {
               "name": "冒险",
-              "count": 510,
-              "total_count": 58211
+              "count": 512,
+              "total_count": 58292
             },
             {
               "name": "轮回",
-              "count": 438,
-              "total_count": 17997
+              "count": 440,
+              "total_count": 18012
             },
             {
               "name": "小说改",
-              "count": 435,
-              "total_count": 171122
+              "count": 436,
+              "total_count": 170900
             }
           ],
           "score": 7.2,
@@ -7059,7 +7067,7 @@
           "id": 633836,
           "eps": 8,
           "volumes": 0,
-          "collection_total": 14322,
+          "collection_total": 14338,
           "rank": 1956
         },
         "subject_id": 633836,
@@ -7089,28 +7097,28 @@
           "tags": [
             {
               "name": "里番",
-              "count": 205,
-              "total_count": 321733
+              "count": 208,
+              "total_count": 321814
             },
             {
               "name": "2026年10月",
-              "count": 155,
-              "total_count": 15764
+              "count": 156,
+              "total_count": 15811
             },
             {
               "name": "漫画改",
-              "count": 145,
-              "total_count": 903661
+              "count": 147,
+              "total_count": 903201
             },
             {
               "name": "TV",
-              "count": 128,
-              "total_count": 1461544
+              "count": 130,
+              "total_count": 1461951
             },
             {
               "name": "泡面番",
-              "count": 125,
-              "total_count": 158740
+              "count": 127,
+              "total_count": 158762
             },
             {
               "name": "雪女",
@@ -7119,23 +7127,23 @@
             },
             {
               "name": "2026",
-              "count": 89,
-              "total_count": 59610
+              "count": 90,
+              "total_count": 59714
             },
             {
               "name": "僧侣档",
-              "count": 67,
-              "total_count": 2429
+              "count": 68,
+              "total_count": 2433
             },
             {
               "name": "日本",
-              "count": 66,
-              "total_count": 323629
+              "count": 67,
+              "total_count": 323855
             },
             {
               "name": "后宫",
-              "count": 57,
-              "total_count": 315218
+              "count": 59,
+              "total_count": 315352
             }
           ],
           "score": 5.3,
@@ -7143,7 +7151,7 @@
           "id": 656083,
           "eps": 8,
           "volumes": 0,
-          "collection_total": 3806,
+          "collection_total": 3833,
           "rank": 9418
         },
         "subject_id": 656083,
@@ -7173,53 +7181,53 @@
           "tags": [
             {
               "name": "BanGDream",
-              "count": 8206,
-              "total_count": 21603
+              "count": 8209,
+              "total_count": 21613
             },
             {
               "name": "原创",
-              "count": 7597,
-              "total_count": 643134
+              "count": 7601,
+              "total_count": 642713
             },
             {
               "name": "音乐",
-              "count": 6979,
-              "total_count": 107126
+              "count": 6981,
+              "total_count": 107171
             },
             {
               "name": "百合",
-              "count": 6125,
-              "total_count": 418413
+              "count": 6127,
+              "total_count": 418598
             },
             {
               "name": "扭曲",
-              "count": 5590,
-              "total_count": 12409
+              "count": 5591,
+              "total_count": 12411
             },
             {
               "name": "2023年7月",
               "count": 3614,
-              "total_count": 28588
+              "total_count": 28586
             },
             {
               "name": "乐队",
-              "count": 3181,
-              "total_count": 24324
+              "count": 3183,
+              "total_count": 24340
             },
             {
               "name": "偶像",
               "count": 3039,
-              "total_count": 73423
+              "total_count": 73435
             },
             {
               "name": "TV",
-              "count": 2965,
-              "total_count": 1461558
+              "count": 2966,
+              "total_count": 1461942
             },
             {
               "name": "3D",
               "count": 2617,
-              "total_count": 52396
+              "total_count": 52409
             }
           ],
           "score": 7.9,
@@ -7227,7 +7235,7 @@
           "id": 428735,
           "eps": 13,
           "volumes": 0,
-          "collection_total": 59872,
+          "collection_total": 59914,
           "rank": 284
         },
         "subject_id": 428735,
@@ -7257,53 +7265,53 @@
           "tags": [
             {
               "name": "异世界",
-              "count": 1698,
-              "total_count": 278262
+              "count": 1700,
+              "total_count": 278516
             },
             {
               "name": "奇幻",
-              "count": 1262,
-              "total_count": 500717
+              "count": 1263,
+              "total_count": 501100
             },
             {
               "name": "2026年4月",
-              "count": 1133,
-              "total_count": 27034
+              "count": 1134,
+              "total_count": 27041
             },
             {
               "name": "战斗",
-              "count": 1044,
-              "total_count": 498380
+              "count": 1046,
+              "total_count": 498535
             },
             {
               "name": "WHITEFOX",
-              "count": 996,
-              "total_count": 34907
+              "count": 998,
+              "total_count": 34934
             },
             {
               "name": "TV",
-              "count": 946,
-              "total_count": 1461542
+              "count": 947,
+              "total_count": 1461862
             },
             {
               "name": "轻小说改",
               "count": 891,
-              "total_count": 514652
+              "total_count": 514944
             },
             {
               "name": "小说改",
-              "count": 658,
-              "total_count": 171122
+              "count": 659,
+              "total_count": 170875
             },
             {
               "name": "冒险",
-              "count": 637,
-              "total_count": 58211
+              "count": 639,
+              "total_count": 58267
             },
             {
               "name": "轮回",
-              "count": 606,
-              "total_count": 17997
+              "count": 608,
+              "total_count": 18012
             }
           ],
           "score": 7.7,
@@ -7311,7 +7319,7 @@
           "id": 547888,
           "eps": 11,
           "volumes": 0,
-          "collection_total": 20139,
+          "collection_total": 20157,
           "rank": 519
         },
         "subject_id": 547888,
@@ -7346,48 +7354,48 @@
             },
             {
               "name": "漫画改",
-              "count": 2195,
-              "total_count": 903661
+              "count": 2196,
+              "total_count": 903195
             },
             {
               "name": "2014年7月",
               "count": 1984,
-              "total_count": 24252
+              "total_count": 24260
             },
             {
               "name": "战斗",
               "count": 1809,
-              "total_count": 498380
+              "total_count": 498574
             },
             {
               "name": "TV",
               "count": 1548,
-              "total_count": 1461546
+              "total_count": 1461928
             },
             {
               "name": "StudioPierrot",
               "count": 1308,
-              "total_count": 12573
+              "total_count": 12576
             },
             {
               "name": "奇幻",
-              "count": 963,
-              "total_count": 500718
+              "count": 964,
+              "total_count": 501165
             },
             {
               "name": "2014",
               "count": 861,
-              "total_count": 73139
+              "total_count": 73149
             },
             {
               "name": "漫改",
               "count": 784,
-              "total_count": 374028
+              "total_count": 374147
             },
             {
               "name": "花泽香菜",
               "count": 678,
-              "total_count": 43700
+              "total_count": 43701
             }
           ],
           "score": 6.8,
@@ -7395,7 +7403,7 @@
           "id": 93714,
           "eps": 12,
           "volumes": 0,
-          "collection_total": 31054,
+          "collection_total": 31068,
           "rank": 3661
         },
         "subject_id": 93714,
@@ -7428,17 +7436,17 @@
             {
               "name": "GAL改",
               "count": 2879,
-              "total_count": 80347
+              "total_count": 80361
             },
             {
               "name": "key",
-              "count": 2349,
-              "total_count": 47754
+              "count": 2350,
+              "total_count": 47764
             },
             {
               "name": "恋爱",
-              "count": 2213,
-              "total_count": 592521
+              "count": 2214,
+              "total_count": 592833
             },
             {
               "name": "2025年4月",
@@ -7447,33 +7455,33 @@
             },
             {
               "name": "游戏改",
-              "count": 1531,
-              "total_count": 168901
+              "count": 1530,
+              "total_count": 168627
             },
             {
               "name": "TV",
               "count": 1514,
-              "total_count": 1461558
+              "total_count": 1461954
             },
             {
               "name": "Feel.",
               "count": 1288,
-              "total_count": 20796
+              "total_count": 20808
             },
             {
               "name": "麻枝准",
               "count": 1102,
-              "total_count": 23682
+              "total_count": 23691
             },
             {
               "name": "治愈",
-              "count": 1022,
-              "total_count": 311712
+              "count": 1023,
+              "total_count": 311824
             },
             {
               "name": "日本",
               "count": 792,
-              "total_count": 323626
+              "total_count": 323856
             }
           ],
           "score": 7.2,
@@ -7481,7 +7489,7 @@
           "id": 363957,
           "eps": 26,
           "volumes": 0,
-          "collection_total": 29181,
+          "collection_total": 29192,
           "rank": 1979
         },
         "subject_id": 363957,
@@ -7514,53 +7522,53 @@
           "tags": [
             {
               "name": "后宫",
-              "count": 1051,
-              "total_count": 315206
+              "count": 1052,
+              "total_count": 315352
             },
             {
               "name": "轻小说改",
-              "count": 773,
-              "total_count": 514635
+              "count": 774,
+              "total_count": 514976
             },
             {
               "name": "约会大作战",
               "count": 692,
-              "total_count": 9643
+              "total_count": 9645
             },
             {
               "name": "恋爱",
-              "count": 668,
-              "total_count": 592495
+              "count": 669,
+              "total_count": 592833
             },
             {
               "name": "2024年4月",
               "count": 633,
-              "total_count": 36609
+              "total_count": 36615
             },
             {
               "name": "战斗",
               "count": 536,
-              "total_count": 498350
+              "total_count": 498580
             },
             {
               "name": "TV",
               "count": 513,
-              "total_count": 1461530
+              "total_count": 1461954
             },
             {
               "name": "GeekToys",
-              "count": 366,
-              "total_count": 3251
+              "count": 367,
+              "total_count": 3256
             },
             {
               "name": "2024",
               "count": 286,
-              "total_count": 73889
+              "total_count": 73896
             },
             {
               "name": "轻改",
               "count": 250,
-              "total_count": 157638
+              "total_count": 157675
             }
           ],
           "score": 6.6,
@@ -7568,7 +7576,7 @@
           "id": 389466,
           "eps": 12,
           "volumes": 0,
-          "collection_total": 10769,
+          "collection_total": 10778,
           "rank": 4733
         },
         "subject_id": 389466,
@@ -7603,38 +7611,38 @@
           "tags": [
             {
               "name": "催泪",
-              "count": 2831,
-              "total_count": 62120
+              "count": 2832,
+              "total_count": 62131
             },
             {
               "name": "原创",
-              "count": 2707,
-              "total_count": 643092
+              "count": 2706,
+              "total_count": 642688
             },
             {
               "name": "动画工房",
-              "count": 2561,
-              "total_count": 65297
+              "count": 2562,
+              "total_count": 65331
             },
             {
               "name": "恋爱",
               "count": 2556,
-              "total_count": 592481
+              "total_count": 592812
             },
             {
               "name": "2015年4月",
               "count": 1690,
-              "total_count": 27156
+              "total_count": 27159
             },
             {
               "name": "科幻",
               "count": 1629,
-              "total_count": 264376
+              "total_count": 264461
             },
             {
               "name": "TV",
               "count": 1350,
-              "total_count": 1461503
+              "total_count": 1461889
             },
             {
               "name": "可塑性记忆",
@@ -7644,7 +7652,7 @@
             {
               "name": "2015",
               "count": 842,
-              "total_count": 70854
+              "total_count": 70866
             },
             {
               "name": "林直孝",
@@ -7657,7 +7665,7 @@
           "id": 114685,
           "eps": 13,
           "volumes": 0,
-          "collection_total": 30772,
+          "collection_total": 30791,
           "rank": 2539
         },
         "subject_id": 114685,
@@ -7691,27 +7699,27 @@
             {
               "name": "2023年10月",
               "count": 1912,
-              "total_count": 38235
+              "total_count": 38214
             },
             {
               "name": "原创",
-              "count": 1671,
-              "total_count": 643020
+              "count": 1670,
+              "total_count": 642711
             },
             {
               "name": "TV",
               "count": 1362,
-              "total_count": 1461370
+              "total_count": 1461925
             },
             {
               "name": "galgame",
               "count": 1094,
-              "total_count": 4182
+              "total_count": 4197
             },
             {
               "name": "漫画改",
               "count": 1002,
-              "total_count": 903519
+              "total_count": 903190
             },
             {
               "name": "st.SILVER",
@@ -7721,7 +7729,7 @@
             {
               "name": "穿越",
               "count": 677,
-              "total_count": 66833
+              "total_count": 66859
             },
             {
               "name": "GALGAME科普",
@@ -7731,12 +7739,12 @@
             {
               "name": "2023",
               "count": 627,
-              "total_count": 83734
+              "total_count": 83744
             },
             {
               "name": "科普",
               "count": 481,
-              "total_count": 13225
+              "total_count": 13232
             }
           ],
           "score": 5.5,
@@ -7744,7 +7752,7 @@
           "id": 413741,
           "eps": 13,
           "volumes": 0,
-          "collection_total": 16730,
+          "collection_total": 16737,
           "rank": 9446
         },
         "subject_id": 413741,
@@ -7759,41 +7767,6 @@
   },
   "calendar": {
     "days": [
-      {
-        "date": "2025-11-30",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-01",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-02",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-03",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-04",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-05",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-06",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2025-12-07",
         "level": 0,
@@ -9611,6 +9584,11 @@
       },
       {
         "date": "2026-12-05",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-06",
         "level": 0,
         "count": 0
       }
