@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "sources": {
-    "github": "2026-12-12",
-    "repos": "2026-12-12",
-    "languages": "2026-12-12",
-    "followers": "2026-12-12",
-    "following": "2026-12-12",
-    "starred": "2026-12-12",
-    "games": "2026-12-11",
-    "anime": "2026-12-12",
-    "calendar": "2026-12-12",
-    "characters": "2026-12-12"
+    "github": "2026-12-13",
+    "repos": "2026-12-13",
+    "languages": "2026-12-13",
+    "followers": "2026-12-13",
+    "following": "2026-12-13",
+    "starred": "2026-12-13",
+    "games": "2026-12-13",
+    "anime": "2026-12-13",
+    "calendar": "2026-12-13",
+    "characters": "2026-12-13"
   },
   "favorites": 7,
   "playing": 6,
@@ -22,7 +22,5 @@
     "wantPlay": 6,
     "wantWatch": 1
   },
-  "warnings": [
-    "games: cached snapshot retained; The operation was aborted due to timeout"
-  ]
+  "warnings": []
 }
