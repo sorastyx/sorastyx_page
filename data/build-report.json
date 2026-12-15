@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "sources": {
-    "github": "2026-12-14",
-    "repos": "2026-12-14",
-    "languages": "2026-12-14",
-    "followers": "2026-12-14",
-    "following": "2026-12-14",
-    "starred": "2026-12-14",
-    "games": "2026-12-14",
-    "anime": "2026-12-14",
-    "calendar": "2026-12-14",
+    "github": "2026-12-15",
+    "repos": "2026-12-15",
+    "languages": "2026-12-15",
+    "followers": "2026-12-15",
+    "following": "2026-12-15",
+    "starred": "2026-12-15",
+    "games": "2026-12-15",
+    "anime": "2026-12-15",
+    "calendar": "2026-12-15",
     "characters": "2026-12-14"
   },
   "favorites": 7,
@@ -22,5 +22,7 @@
     "wantPlay": 6,
     "wantWatch": 1
   },
-  "warnings": []
+  "warnings": [
+    "characters: cached snapshot retained; HTTP 502: https://bgm.tv/user/722867/mono/character"
+  ]
 }
