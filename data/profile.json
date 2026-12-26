@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-25",
+  "fetchedAt": "2026-12-26",
   "sources": {
-    "github": "2026-12-25",
-    "repos": "2026-12-25",
-    "languages": "2026-12-25",
-    "followers": "2026-12-25",
-    "following": "2026-12-25",
-    "starred": "2026-12-25",
-    "games": "2026-12-25",
-    "anime": "2026-12-25",
-    "calendar": "2026-12-25",
-    "characters": "2026-12-25"
+    "github": "2026-12-26",
+    "repos": "2026-12-26",
+    "languages": "2026-12-26",
+    "followers": "2026-12-26",
+    "following": "2026-12-26",
+    "starred": "2026-12-26",
+    "games": "2026-12-26",
+    "anime": "2026-12-26",
+    "calendar": "2026-12-26",
+    "characters": "2026-12-26"
   },
   "github": {
     "login": "sorastyx",
@@ -789,13 +789,13 @@
       "deployments_url": "https://api.github.com/repos/sorastyx/sorastyx/deployments",
       "created_at": "2026-10-05T14:16:15Z",
       "updated_at": "2026-11-12T03:56:31Z",
-      "pushed_at": "2026-12-24T02:34:09Z",
+      "pushed_at": "2026-12-25T02:31:14Z",
       "git_url": "git://github.com/sorastyx/sorastyx.git",
       "ssh_url": "git@github.com:sorastyx/sorastyx.git",
       "clone_url": "https://github.com/sorastyx/sorastyx.git",
       "svn_url": "https://github.com/sorastyx/sorastyx",
       "homepage": null,
-      "size": 72113,
+      "size": 72624,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "JavaScript",
@@ -1009,13 +1009,13 @@
       "deployments_url": "https://api.github.com/repos/sorastyx/sorastyx_page/deployments",
       "created_at": "2026-10-05T13:09:17Z",
       "updated_at": "2026-11-12T03:56:25Z",
-      "pushed_at": "2026-12-24T02:31:15Z",
+      "pushed_at": "2026-12-25T02:29:36Z",
       "git_url": "git://github.com/sorastyx/sorastyx_page.git",
       "ssh_url": "git@github.com:sorastyx/sorastyx_page.git",
       "clone_url": "https://github.com/sorastyx/sorastyx_page.git",
       "svn_url": "https://github.com/sorastyx/sorastyx_page",
       "homepage": null,
-      "size": 75195,
+      "size": 75706,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "JavaScript",
@@ -2037,7 +2037,7 @@
       "releases_url": "https://api.github.com/repos/Moongazer-Project/Moongazer/releases{/id}",
       "deployments_url": "https://api.github.com/repos/Moongazer-Project/Moongazer/deployments",
       "created_at": "2026-11-19T14:52:11Z",
-      "updated_at": "2026-12-25T02:22:44Z",
+      "updated_at": "2026-12-25T15:27:59Z",
       "pushed_at": "2026-12-24T15:10:30Z",
       "git_url": "git://github.com/Moongazer-Project/Moongazer.git",
       "ssh_url": "git@github.com:Moongazer-Project/Moongazer.git",
@@ -2045,8 +2045,8 @@
       "svn_url": "https://github.com/Moongazer-Project/Moongazer",
       "homepage": "",
       "size": 10114,
-      "stargazers_count": 142,
-      "watchers_count": 142,
+      "stargazers_count": 144,
+      "watchers_count": 144,
       "language": "TypeScript",
       "has_issues": true,
       "has_projects": true,
@@ -2075,7 +2075,7 @@
       "visibility": "public",
       "forks": 19,
       "open_issues": 9,
-      "watchers": 142,
+      "watchers": 144,
       "default_branch": "main",
       "permissions": {
         "admin": false,
@@ -2153,16 +2153,16 @@
       "releases_url": "https://api.github.com/repos/babalae/better-genshin-impact/releases{/id}",
       "deployments_url": "https://api.github.com/repos/babalae/better-genshin-impact/deployments",
       "created_at": "2023-08-27T01:02:45Z",
-      "updated_at": "2026-12-25T01:46:09Z",
-      "pushed_at": "2026-12-24T18:39:36Z",
+      "updated_at": "2026-12-25T19:51:05Z",
+      "pushed_at": "2026-12-25T16:59:39Z",
       "git_url": "git://github.com/babalae/better-genshin-impact.git",
       "ssh_url": "git@github.com:babalae/better-genshin-impact.git",
       "clone_url": "https://github.com/babalae/better-genshin-impact.git",
       "svn_url": "https://github.com/babalae/better-genshin-impact",
       "homepage": "https://bettergi.com",
-      "size": 381716,
-      "stargazers_count": 19160,
-      "watchers_count": 19160,
+      "size": 381812,
+      "stargazers_count": 19191,
+      "watchers_count": 19191,
       "language": "C#",
       "has_issues": true,
       "has_projects": true,
@@ -2170,11 +2170,11 @@
       "has_wiki": true,
       "has_pages": false,
       "has_discussions": true,
-      "forks_count": 1457,
+      "forks_count": 1462,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 625,
+      "open_issues_count": 628,
       "license": {
         "key": "gpl-3.0",
         "name": "GNU General Public License v3.0",
@@ -2196,9 +2196,9 @@
         "yuanshen"
       ],
       "visibility": "public",
-      "forks": 1457,
-      "open_issues": 625,
-      "watchers": 19160,
+      "forks": 1462,
+      "open_issues": 628,
+      "watchers": 19191,
       "default_branch": "refactor/20260930",
       "permissions": {
         "admin": false,
@@ -2232,27 +2232,27 @@
             {
               "name": "推理",
               "count": 1237,
-              "total_count": 18890
+              "total_count": 18896
             },
             {
               "name": "弹丸论破",
               "count": 1211,
-              "total_count": 3080
+              "total_count": 3082
             },
             {
               "name": "AVG",
               "count": 858,
-              "total_count": 73643
+              "total_count": 73663
             },
             {
               "name": "悬疑",
               "count": 688,
-              "total_count": 33847
+              "total_count": 33862
             },
             {
               "name": "PSP",
-              "count": 643,
-              "total_count": 32081
+              "count": 644,
+              "total_count": 32083
             },
             {
               "name": "Spike",
@@ -2261,8 +2261,8 @@
             },
             {
               "name": "神作",
-              "count": 261,
-              "total_count": 19779
+              "count": 262,
+              "total_count": 19783
             },
             {
               "name": "狛枝凪斗",
@@ -2272,7 +2272,7 @@
             {
               "name": "PC",
               "count": 156,
-              "total_count": 331916
+              "total_count": 332008
             },
             {
               "name": "chunsoft",
@@ -2285,8 +2285,8 @@
           "id": 39066,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 8215,
-          "rank": 102
+          "collection_total": 8217,
+          "rank": 103
         },
         "subject_id": 39066,
         "vol_status": 0,
@@ -2318,27 +2318,27 @@
             {
               "name": "推理",
               "count": 1195,
-              "total_count": 18890
+              "total_count": 18896
             },
             {
               "name": "弹丸论破",
-              "count": 1039,
-              "total_count": 3080
+              "count": 1040,
+              "total_count": 3082
             },
             {
               "name": "AVG",
               "count": 803,
-              "total_count": 73643
+              "total_count": 73663
             },
             {
               "name": "PSP",
               "count": 741,
-              "total_count": 32081
+              "total_count": 32083
             },
             {
               "name": "悬疑",
               "count": 427,
-              "total_count": 33847
+              "total_count": 33862
             },
             {
               "name": "Spike",
@@ -2353,12 +2353,12 @@
             {
               "name": "PC",
               "count": 173,
-              "total_count": 331916
+              "total_count": 332008
             },
             {
               "name": "2010",
               "count": 167,
-              "total_count": 3987
+              "total_count": 3988
             },
             {
               "name": "ダンガンロンパ",
@@ -2371,7 +2371,7 @@
           "id": 10336,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 7924,
+          "collection_total": 7927,
           "rank": 726
         },
         "subject_id": 10336,
@@ -2402,12 +2402,12 @@
             {
               "name": "Galgame",
               "count": 1192,
-              "total_count": 468323
+              "total_count": 468385
             },
             {
               "name": "悬疑",
               "count": 696,
-              "total_count": 33846
+              "total_count": 33847
             },
             {
               "name": "范乃秋晴",
@@ -2447,7 +2447,7 @@
             {
               "name": "PC",
               "count": 178,
-              "total_count": 331871
+              "total_count": 331928
             }
           ],
           "score": 7.9,
@@ -2455,7 +2455,7 @@
           "id": 210068,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 6790,
+          "collection_total": 6791,
           "rank": 473
         },
         "subject_id": 210068,
@@ -2486,12 +2486,12 @@
             {
               "name": "KID",
               "count": 147,
-              "total_count": 6807
+              "total_count": 6824
             },
             {
               "name": "打越钢太郎",
               "count": 123,
-              "total_count": 1191
+              "total_count": 1190
             },
             {
               "name": "infinity",
@@ -2501,17 +2501,17 @@
             {
               "name": "Galgame",
               "count": 79,
-              "total_count": 467513
+              "total_count": 468496
             },
             {
               "name": "悬疑",
               "count": 49,
-              "total_count": 33764
+              "total_count": 33862
             },
             {
               "name": "PC",
               "count": 42,
-              "total_count": 331516
+              "total_count": 332008
             },
             {
               "name": "12RIVEN",
@@ -2521,7 +2521,7 @@
             {
               "name": "AVG",
               "count": 37,
-              "total_count": 73568
+              "total_count": 73663
             },
             {
               "name": "integral",
@@ -2529,9 +2529,9 @@
               "total_count": 36
             },
             {
-              "name": "唯心主义",
+              "name": "GAL",
               "count": 21,
-              "total_count": 27
+              "total_count": 48115
             }
           ],
           "score": 7,
@@ -2539,8 +2539,8 @@
           "id": 1736,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 1030,
-          "rank": 3661
+          "collection_total": 1031,
+          "rank": 3660
         },
         "subject_id": 1736,
         "vol_status": 0,
@@ -2570,7 +2570,7 @@
             {
               "name": "AVG",
               "count": 42,
-              "total_count": 73600
+              "total_count": 73648
             },
             {
               "name": "须田刚一",
@@ -2580,17 +2580,17 @@
             {
               "name": "PC",
               "count": 24,
-              "total_count": 331762
+              "total_count": 331927
             },
             {
               "name": "电波",
               "count": 22,
-              "total_count": 8790
+              "total_count": 8808
             },
             {
               "name": "1999",
               "count": 19,
-              "total_count": 912
+              "total_count": 913
             },
             {
               "name": "suda51",
@@ -2600,22 +2600,22 @@
             {
               "name": "悬疑",
               "count": 13,
-              "total_count": 33793
+              "total_count": 33847
             },
             {
               "name": "ADV",
               "count": 12,
-              "total_count": 53390
+              "total_count": 53472
             },
             {
               "name": "PS",
               "count": 9,
-              "total_count": 4434
+              "total_count": 4436
             },
             {
               "name": "STEAM",
               "count": 6,
-              "total_count": 46822
+              "total_count": 46848
             }
           ],
           "score": 7.8,
@@ -2623,8 +2623,8 @@
           "id": 194804,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 475,
-          "rank": 816
+          "collection_total": 476,
+          "rank": 819
         },
         "subject_id": 194804,
         "vol_status": 0,
@@ -2740,7 +2740,7 @@
             {
               "name": "Galgame",
               "count": 560,
-              "total_count": 468327
+              "total_count": 468499
             },
             {
               "name": "紫社",
@@ -2755,37 +2755,37 @@
             {
               "name": "轮回",
               "count": 273,
-              "total_count": 4165
+              "total_count": 4166
             },
             {
               "name": "さかき傘",
               "count": 257,
-              "total_count": 2973
+              "total_count": 2975
             },
             {
               "name": "Purplesoftware",
               "count": 223,
-              "total_count": 3414
+              "total_count": 3416
             },
             {
               "name": "R18",
               "count": 161,
-              "total_count": 45240
+              "total_count": 45297
             },
             {
               "name": "悬疑",
               "count": 152,
-              "total_count": 33846
+              "total_count": 33862
             },
             {
               "name": "PC",
               "count": 142,
-              "total_count": 331872
+              "total_count": 332009
             },
             {
               "name": "2025",
               "count": 104,
-              "total_count": 6976
+              "total_count": 6987
             }
           ],
           "score": 7.5,
@@ -2793,8 +2793,8 @@
           "id": 566420,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 3240,
-          "rank": 1305
+          "collection_total": 3243,
+          "rank": 1316
         },
         "subject_id": 566420,
         "vol_status": 0,
@@ -2912,12 +2912,12 @@
             {
               "name": "Galgame",
               "count": 1273,
-              "total_count": 468346
+              "total_count": 468499
             },
             {
               "name": "猎奇",
               "count": 1154,
-              "total_count": 19395
+              "total_count": 19400
             },
             {
               "name": "CLOCKUP",
@@ -2937,7 +2937,7 @@
             {
               "name": "纯爱",
               "count": 497,
-              "total_count": 31856
+              "total_count": 31862
             },
             {
               "name": "浅生詠",
@@ -2947,12 +2947,12 @@
             {
               "name": "剧情",
               "count": 282,
-              "total_count": 7202
+              "total_count": 7207
             },
             {
               "name": "PC",
               "count": 253,
-              "total_count": 331891
+              "total_count": 332009
             },
             {
               "name": "近神作",
@@ -2965,8 +2965,8 @@
           "id": 19385,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 7122,
-          "rank": 3042
+          "collection_total": 7125,
+          "rank": 3044
         },
         "subject_id": 19385,
         "vol_status": 0,
@@ -2995,53 +2995,53 @@
           "tags": [
             {
               "name": "百合",
-              "count": 1225,
-              "total_count": 24724
+              "count": 1227,
+              "total_count": 24732
             },
             {
               "name": "推理",
-              "count": 1033,
-              "total_count": 18890
+              "count": 1035,
+              "total_count": 18896
             },
             {
               "name": "Galgame",
-              "count": 1016,
-              "total_count": 468366
+              "count": 1018,
+              "total_count": 468499
             },
             {
               "name": "悬疑",
-              "count": 842,
-              "total_count": 33847
+              "count": 844,
+              "total_count": 33862
             },
             {
               "name": "魔法少女",
-              "count": 765,
-              "total_count": 1995
+              "count": 767,
+              "total_count": 1997
             },
             {
               "name": "全年龄",
-              "count": 589,
-              "total_count": 38353
+              "count": 591,
+              "total_count": 38374
             },
             {
               "name": "ADV",
               "count": 516,
-              "total_count": 53471
+              "total_count": 53491
             },
             {
               "name": "PC",
               "count": 505,
-              "total_count": 331910
+              "total_count": 332009
             },
             {
               "name": "游戏",
               "count": 356,
-              "total_count": 164379
+              "total_count": 164437
             },
             {
               "name": "2025",
-              "count": 353,
-              "total_count": 6978
+              "count": 355,
+              "total_count": 6987
             }
           ],
           "score": 7.2,
@@ -3049,8 +3049,8 @@
           "id": 488392,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 8345,
-          "rank": 2415
+          "collection_total": 8347,
+          "rank": 2412
         },
         "subject_id": 488392,
         "vol_status": 0,
@@ -3082,7 +3082,7 @@
             {
               "name": "Galgame",
               "count": 802,
-              "total_count": 468375
+              "total_count": 468496
             },
             {
               "name": "命运石之门",
@@ -3102,32 +3102,32 @@
             {
               "name": "悬疑",
               "count": 268,
-              "total_count": 33847
+              "total_count": 33862
             },
             {
               "name": "5pb.",
               "count": 267,
-              "total_count": 3383
+              "total_count": 3384
             },
             {
               "name": "AVG",
               "count": 213,
-              "total_count": 73643
+              "total_count": 73663
             },
             {
               "name": "Nitro+",
               "count": 188,
-              "total_count": 11874
+              "total_count": 11875
             },
             {
               "name": "PC",
               "count": 133,
-              "total_count": 331916
+              "total_count": 332008
             },
             {
               "name": "ADV",
               "count": 127,
-              "total_count": 53471
+              "total_count": 53490
             }
           ],
           "score": 7.9,
@@ -3136,7 +3136,7 @@
           "eps": 0,
           "volumes": 0,
           "collection_total": 6012,
-          "rank": 502
+          "rank": 503
         },
         "subject_id": 129820,
         "vol_status": 0,
@@ -3168,7 +3168,7 @@
             {
               "name": "Galgame",
               "count": 603,
-              "total_count": 468334
+              "total_count": 468499
             },
             {
               "name": "柚子社",
@@ -3178,7 +3178,7 @@
             {
               "name": "废萌",
               "count": 393,
-              "total_count": 25156
+              "total_count": 25167
             },
             {
               "name": "Yuzusoft",
@@ -3188,17 +3188,17 @@
             {
               "name": "さかき傘",
               "count": 199,
-              "total_count": 2973
+              "total_count": 2975
             },
             {
               "name": "2025",
               "count": 155,
-              "total_count": 6977
+              "total_count": 6987
             },
             {
               "name": "PC",
               "count": 154,
-              "total_count": 331877
+              "total_count": 332009
             },
             {
               "name": "夏和小",
@@ -3213,7 +3213,7 @@
             {
               "name": "Windows",
               "count": 78,
-              "total_count": 46323
+              "total_count": 46344
             }
           ],
           "score": 6.9,
@@ -3221,8 +3221,8 @@
           "id": 561526,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 4175,
-          "rank": 4247
+          "collection_total": 4179,
+          "rank": 4246
         },
         "subject_id": 561526,
         "vol_status": 0,
@@ -3262,38 +3262,38 @@
             },
             {
               "name": "Galgame",
-              "count": 409,
-              "total_count": 468337
+              "count": 410,
+              "total_count": 468496
             },
             {
               "name": "田中ロミオ",
-              "count": 372,
-              "total_count": 10584
+              "count": 373,
+              "total_count": 10586
             },
             {
               "name": "悬疑",
-              "count": 256,
-              "total_count": 33846
+              "count": 257,
+              "total_count": 33862
             },
             {
               "name": "賽博朋克",
-              "count": 205,
-              "total_count": 633
+              "count": 206,
+              "total_count": 634
             },
             {
               "name": "全年龄",
               "count": 145,
-              "total_count": 38345
+              "total_count": 38374
             },
             {
               "name": "PC",
               "count": 123,
-              "total_count": 331877
+              "total_count": 332008
             },
             {
               "name": "AVG",
               "count": 101,
-              "total_count": 73636
+              "total_count": 73663
             },
             {
               "name": "世界观",
@@ -3311,8 +3311,8 @@
           "id": 1079,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 3768,
-          "rank": 351
+          "collection_total": 3770,
+          "rank": 350
         },
         "subject_id": 1079,
         "vol_status": 0,
@@ -3342,17 +3342,17 @@
             {
               "name": "Galgame",
               "count": 137,
-              "total_count": 468054
+              "total_count": 468496
             },
             {
               "name": "KID",
               "count": 71,
-              "total_count": 6817
+              "total_count": 6824
             },
             {
               "name": "5pb.",
               "count": 57,
-              "total_count": 3383
+              "total_count": 3384
             },
             {
               "name": "志倉千代丸",
@@ -3372,17 +3372,17 @@
             {
               "name": "AVG",
               "count": 32,
-              "total_count": 73612
+              "total_count": 73663
             },
             {
               "name": "悬疑",
               "count": 30,
-              "total_count": 33826
+              "total_count": 33862
             },
             {
               "name": "GAL",
               "count": 29,
-              "total_count": 48101
+              "total_count": 48115
             },
             {
               "name": "Xbox",
@@ -3440,13 +3440,13 @@
             },
             {
               "name": "Galgame",
-              "count": 1825,
-              "total_count": 468375
+              "count": 1826,
+              "total_count": 468453
             },
             {
               "name": "Nitro+",
               "count": 1516,
-              "total_count": 11874
+              "total_count": 11875
             },
             {
               "name": "空想科学ADV",
@@ -3471,12 +3471,12 @@
             {
               "name": "PC",
               "count": 488,
-              "total_count": 331916
+              "total_count": 331972
             },
             {
               "name": "AVG",
               "count": 340,
-              "total_count": 73643
+              "total_count": 73656
             }
           ],
           "score": 8.9,
@@ -3484,7 +3484,7 @@
           "id": 3154,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 16209,
+          "collection_total": 16211,
           "rank": 12
         },
         "subject_id": 3154,
@@ -3517,8 +3517,8 @@
           "tags": [
             {
               "name": "Galgame",
-              "count": 1435,
-              "total_count": 468357
+              "count": 1436,
+              "total_count": 468499
             },
             {
               "name": "Qruppo",
@@ -3533,7 +3533,7 @@
             {
               "name": "搞笑",
               "count": 476,
-              "total_count": 3384
+              "total_count": 3386
             },
             {
               "name": "倉骨治人",
@@ -3543,22 +3543,22 @@
             {
               "name": "PC",
               "count": 361,
-              "total_count": 331902
+              "total_count": 332009
             },
             {
               "name": "燃",
               "count": 360,
-              "total_count": 5331
+              "total_count": 5334
             },
             {
               "name": "2022",
               "count": 300,
-              "total_count": 8412
+              "total_count": 8416
             },
             {
               "name": "R18",
               "count": 233,
-              "total_count": 45248
+              "total_count": 45297
             },
             {
               "name": "骨折王子",
@@ -3571,8 +3571,8 @@
           "id": 347780,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 8940,
-          "rank": 63
+          "collection_total": 8944,
+          "rank": 62
         },
         "subject_id": 347780,
         "vol_status": 0,
@@ -3608,22 +3608,22 @@
             {
               "name": "key",
               "count": 2401,
-              "total_count": 20607
+              "total_count": 20613
             },
             {
               "name": "Galgame",
               "count": 2145,
-              "total_count": 468337
+              "total_count": 468496
             },
             {
               "name": "麻枝准",
               "count": 1574,
-              "total_count": 9418
+              "total_count": 9422
             },
             {
               "name": "全年龄",
               "count": 1145,
-              "total_count": 38345
+              "total_count": 38374
             },
             {
               "name": "新島夕",
@@ -3633,7 +3633,7 @@
             {
               "name": "水月陵",
               "count": 594,
-              "total_count": 4580
+              "total_count": 4581
             },
             {
               "name": "和泉つばす",
@@ -3643,12 +3643,12 @@
             {
               "name": "2018",
               "count": 347,
-              "total_count": 8728
+              "total_count": 8732
             },
             {
               "name": "催泪",
               "count": 343,
-              "total_count": 7954
+              "total_count": 7957
             },
             {
               "name": "na-ga",
@@ -3661,8 +3661,8 @@
           "id": 200763,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 11309,
-          "rank": 205
+          "collection_total": 11312,
+          "rank": 206
         },
         "subject_id": 200763,
         "vol_status": 0,
@@ -3750,7 +3750,7 @@
           "eps": 0,
           "volumes": 0,
           "collection_total": 5524,
-          "rank": 1019
+          "rank": 1020
         },
         "subject_id": 292024,
         "vol_status": 0,
@@ -3837,7 +3837,7 @@
           "eps": 0,
           "volumes": 0,
           "collection_total": 519,
-          "rank": 4927
+          "rank": 4926
         },
         "subject_id": 172745,
         "vol_status": 0,
@@ -4013,7 +4013,7 @@
           "eps": 0,
           "volumes": 0,
           "collection_total": 2447,
-          "rank": 7414
+          "rank": 7417
         },
         "subject_id": 231561,
         "vol_status": 0,
@@ -4100,7 +4100,7 @@
           "eps": 0,
           "volumes": 0,
           "collection_total": 442,
-          "rank": 10416
+          "rank": 10418
         },
         "subject_id": 283285,
         "vol_status": 0,
@@ -4134,28 +4134,28 @@
           "tags": [
             {
               "name": "KID",
-              "count": 1129,
-              "total_count": 6823
+              "count": 1130,
+              "total_count": 6824
             },
             {
               "name": "Galgame",
-              "count": 1051,
-              "total_count": 468376
+              "count": 1053,
+              "total_count": 468500
             },
             {
               "name": "打越刚太郎",
-              "count": 1008,
-              "total_count": 2192
+              "count": 1009,
+              "total_count": 2195
             },
             {
               "name": "infinity",
-              "count": 872,
-              "total_count": 2355
+              "count": 873,
+              "total_count": 2357
             },
             {
               "name": "悬疑",
               "count": 839,
-              "total_count": 33847
+              "total_count": 33862
             },
             {
               "name": "中泽工",
@@ -4165,7 +4165,7 @@
             {
               "name": "AVG",
               "count": 481,
-              "total_count": 73643
+              "total_count": 73661
             },
             {
               "name": "Remember11",
@@ -4175,12 +4175,12 @@
             {
               "name": "PC",
               "count": 236,
-              "total_count": 331917
+              "total_count": 332009
             },
             {
               "name": "神作",
               "count": 225,
-              "total_count": 19779
+              "total_count": 19783
             }
           ],
           "score": 8.9,
@@ -4188,7 +4188,7 @@
           "id": 1127,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 9356,
+          "collection_total": 9361,
           "rank": 14
         },
         "subject_id": 1127,
@@ -4273,7 +4273,7 @@
           "eps": 0,
           "volumes": 0,
           "collection_total": 719,
-          "rank": 10152
+          "rank": 10156
         },
         "subject_id": 499055,
         "vol_status": 0,
@@ -4305,22 +4305,22 @@
             {
               "name": "田中ロミオ",
               "count": 668,
-              "total_count": 10585
+              "total_count": 10586
             },
             {
               "name": "Galgame",
-              "count": 464,
-              "total_count": 468360
+              "count": 463,
+              "total_count": 468496
             },
             {
               "name": "哲学",
               "count": 223,
-              "total_count": 5154
+              "total_count": 5155
             },
             {
               "name": "科幻",
               "count": 130,
-              "total_count": 9979
+              "total_count": 9980
             },
             {
               "name": "求汉化",
@@ -4334,8 +4334,8 @@
             },
             {
               "name": "xuse",
-              "count": 96,
-              "total_count": 326
+              "count": 95,
+              "total_count": 325
             },
             {
               "name": "近未来预测",
@@ -4345,12 +4345,12 @@
             {
               "name": "2005",
               "count": 78,
-              "total_count": 2765
+              "total_count": 2766
             },
             {
               "name": "PC",
-              "count": 74,
-              "total_count": 331904
+              "count": 73,
+              "total_count": 332008
             }
           ],
           "score": 8.3,
@@ -4358,8 +4358,8 @@
           "id": 7978,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 4519,
-          "rank": 207
+          "collection_total": 4520,
+          "rank": 209
         },
         "subject_id": 7978,
         "vol_status": 0,
@@ -4397,19 +4397,19 @@
               "total_count": 1813
             },
             {
-              "name": "Galgame",
+              "name": "Liar-soft",
               "count": 509,
-              "total_count": 468384
+              "total_count": 3236
             },
             {
-              "name": "Liar-soft",
-              "count": 508,
-              "total_count": 3235
+              "name": "Galgame",
+              "count": 509,
+              "total_count": 468500
             },
             {
               "name": "哲学",
               "count": 278,
-              "total_count": 5153
+              "total_count": 5155
             },
             {
               "name": "文学",
@@ -4419,11 +4419,11 @@
             {
               "name": "PC",
               "count": 129,
-              "total_count": 331924
+              "total_count": 332009
             },
             {
               "name": "星空欺负俺们文盲",
-              "count": 112,
+              "count": 111,
               "total_count": 112
             },
             {
@@ -4434,12 +4434,12 @@
             {
               "name": "GAL",
               "count": 77,
-              "total_count": 48110
+              "total_count": 48115
             },
             {
               "name": "ADV",
               "count": 57,
-              "total_count": 53472
+              "total_count": 53491
             }
           ],
           "score": 8.5,
@@ -4447,8 +4447,8 @@
           "id": 5395,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 4588,
-          "rank": 108
+          "collection_total": 4591,
+          "rank": 106
         },
         "subject_id": 5395,
         "vol_status": 0,
@@ -4479,13 +4479,13 @@
           "tags": [
             {
               "name": "国产",
-              "count": 925,
-              "total_count": 37136
+              "count": 926,
+              "total_count": 37145
             },
             {
               "name": "ARPG",
-              "count": 819,
-              "total_count": 23306
+              "count": 820,
+              "total_count": 23313
             },
             {
               "name": "游戏科学",
@@ -4495,12 +4495,12 @@
             {
               "name": "PC",
               "count": 466,
-              "total_count": 331875
+              "total_count": 331965
             },
             {
               "name": "西游",
-              "count": 409,
-              "total_count": 412
+              "count": 410,
+              "total_count": 411
             },
             {
               "name": "2024",
@@ -4509,13 +4509,13 @@
             },
             {
               "name": "ACT",
-              "count": 311,
-              "total_count": 52790
+              "count": 312,
+              "total_count": 52803
             },
             {
               "name": "3A",
-              "count": 283,
-              "total_count": 708
+              "count": 284,
+              "total_count": 709
             },
             {
               "name": "中国",
@@ -4525,7 +4525,7 @@
             {
               "name": "PS5",
               "count": 154,
-              "total_count": 11460
+              "total_count": 11463
             }
           ],
           "score": 7.7,
@@ -4533,8 +4533,8 @@
           "id": 313495,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 5942,
-          "rank": 809
+          "collection_total": 5944,
+          "rank": 811
         },
         "subject_id": 313495,
         "vol_status": 0,
@@ -4564,32 +4564,32 @@
             {
               "name": "Galgame",
               "count": 582,
-              "total_count": 468304
+              "total_count": 468499
             },
             {
               "name": "拔作",
               "count": 549,
-              "total_count": 104885
+              "total_count": 104956
             },
             {
               "name": "民俗",
               "count": 384,
-              "total_count": 2878
+              "total_count": 2879
             },
             {
               "name": "Escu:de",
               "count": 355,
-              "total_count": 1510
+              "total_count": 1514
             },
             {
               "name": "悬疑",
               "count": 257,
-              "total_count": 33846
+              "total_count": 33862
             },
             {
               "name": "R18",
               "count": 159,
-              "total_count": 45237
+              "total_count": 45297
             },
             {
               "name": "御苑生メイ",
@@ -4599,17 +4599,17 @@
             {
               "name": "2022",
               "count": 123,
-              "total_count": 8410
+              "total_count": 8416
             },
             {
               "name": "PC",
               "count": 106,
-              "total_count": 331865
+              "total_count": 332009
             },
             {
               "name": "ADV",
               "count": 82,
-              "total_count": 53455
+              "total_count": 53491
             }
           ],
           "score": 6.8,
@@ -4617,7 +4617,7 @@
           "id": 398107,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 3717,
+          "collection_total": 3718,
           "rank": 5228
         },
         "subject_id": 398107,
@@ -4656,17 +4656,17 @@
             {
               "name": "alicesoft",
               "count": 1111,
-              "total_count": 12112
+              "total_count": 12113
             },
             {
               "name": "Galgame",
               "count": 890,
-              "total_count": 468304
+              "total_count": 468499
             },
             {
               "name": "RPG",
               "count": 592,
-              "total_count": 96193
+              "total_count": 96227
             },
             {
               "name": "系列完结",
@@ -4691,12 +4691,12 @@
             {
               "name": "黄油",
               "count": 284,
-              "total_count": 21550
+              "total_count": 21577
             },
             {
               "name": "PC",
               "count": 264,
-              "total_count": 331865
+              "total_count": 332009
             }
           ],
           "score": 9.3,
@@ -4704,7 +4704,7 @@
           "id": 226254,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 7429,
+          "collection_total": 7434,
           "rank": 2
         },
         "subject_id": 226254,
@@ -4738,12 +4738,12 @@
             {
               "name": "minori",
               "count": 2020,
-              "total_count": 8185
+              "total_count": 8188
             },
             {
               "name": "Galgame",
               "count": 1828,
-              "total_count": 468320
+              "total_count": 468496
             },
             {
               "name": "eden",
@@ -4768,22 +4768,22 @@
             {
               "name": "GAL",
               "count": 314,
-              "total_count": 48108
+              "total_count": 48115
             },
             {
               "name": "PC",
               "count": 281,
-              "total_count": 331871
+              "total_count": 332008
             },
             {
               "name": "AVG",
               "count": 250,
-              "total_count": 73635
+              "total_count": 73663
             },
             {
               "name": "鏡遊",
               "count": 242,
-              "total_count": 1066
+              "total_count": 1067
             }
           ],
           "score": 7.8,
@@ -4791,8 +4791,8 @@
           "id": 2288,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 10143,
-          "rank": 631
+          "collection_total": 10145,
+          "rank": 635
         },
         "subject_id": 2288,
         "vol_status": 0,
@@ -4825,53 +4825,53 @@
           "tags": [
             {
               "name": "国产",
-              "count": 576,
-              "total_count": 37125
+              "count": 577,
+              "total_count": 37148
             },
             {
               "name": "Galgame",
-              "count": 527,
-              "total_count": 468172
+              "count": 528,
+              "total_count": 468448
             },
             {
               "name": "历史",
-              "count": 265,
-              "total_count": 3153
+              "count": 266,
+              "total_count": 3155
             },
             {
               "name": "全年龄",
               "count": 260,
-              "total_count": 38320
+              "total_count": 38364
             },
             {
               "name": "零创游戏",
-              "count": 236,
-              "total_count": 267
+              "count": 237,
+              "total_count": 268
             },
             {
               "name": "AVG",
               "count": 213,
-              "total_count": 73620
+              "total_count": 73656
             },
             {
               "name": "萝莉",
-              "count": 151,
-              "total_count": 18938
+              "count": 152,
+              "total_count": 18959
             },
             {
               "name": "PC",
               "count": 123,
-              "total_count": 331806
+              "total_count": 331972
             },
             {
               "name": "公路片",
-              "count": 115,
-              "total_count": 129
+              "count": 116,
+              "total_count": 130
             },
             {
               "name": "2024",
-              "count": 98,
-              "total_count": 7792
+              "count": 99,
+              "total_count": 7796
             }
           ],
           "score": 6,
@@ -4879,8 +4879,8 @@
           "id": 448682,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 2954,
-          "rank": 9659
+          "collection_total": 2955,
+          "rank": 9660
         },
         "subject_id": 448682,
         "vol_status": 0,
@@ -4910,12 +4910,12 @@
             {
               "name": "Galgame",
               "count": 958,
-              "total_count": 468366
+              "total_count": 468495
             },
             {
               "name": "同人",
               "count": 657,
-              "total_count": 34482
+              "total_count": 34494
             },
             {
               "name": "推理悬疑",
@@ -4930,12 +4930,12 @@
             {
               "name": "AVG",
               "count": 398,
-              "total_count": 73642
+              "total_count": 73662
             },
             {
               "name": "悬疑",
               "count": 396,
-              "total_count": 33847
+              "total_count": 33862
             },
             {
               "name": "馆",
@@ -4945,12 +4945,12 @@
             {
               "name": "全年龄",
               "count": 246,
-              "total_count": 38353
+              "total_count": 38373
             },
             {
               "name": "PC",
               "count": 244,
-              "total_count": 331914
+              "total_count": 332000
             },
             {
               "name": "魔女",
@@ -4963,8 +4963,8 @@
           "id": 73806,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 6929,
-          "rank": 136
+          "collection_total": 6931,
+          "rank": 135
         },
         "subject_id": 73806,
         "vol_status": 0,
@@ -5001,22 +5001,22 @@
             {
               "name": "Galgame",
               "count": 726,
-              "total_count": 468281
+              "total_count": 468499
             },
             {
               "name": "狗神煌",
               "count": 630,
-              "total_count": 3360
+              "total_count": 3362
             },
             {
               "name": "SCA-自",
               "count": 391,
-              "total_count": 7803
+              "total_count": 7804
             },
             {
               "name": "治愈",
               "count": 281,
-              "total_count": 6823
+              "total_count": 6826
             },
             {
               "name": "童话",
@@ -5031,7 +5031,7 @@
             {
               "name": "GAL",
               "count": 126,
-              "total_count": 48107
+              "total_count": 48115
             },
             {
               "name": "光源氏计划",
@@ -5041,7 +5041,7 @@
             {
               "name": "汉化",
               "count": 88,
-              "total_count": 33437
+              "total_count": 33438
             }
           ],
           "score": 7.7,
@@ -5049,8 +5049,8 @@
           "id": 41565,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 4838,
-          "rank": 971
+          "collection_total": 4840,
+          "rank": 973
         },
         "subject_id": 41565,
         "vol_status": 0,
@@ -5083,13 +5083,13 @@
           "tags": [
             {
               "name": "Galgame",
-              "count": 2823,
-              "total_count": 468376
+              "count": 2824,
+              "total_count": 468500
             },
             {
               "name": "KID",
               "count": 2289,
-              "total_count": 6823
+              "total_count": 6824
             },
             {
               "name": "Ever17",
@@ -5098,13 +5098,13 @@
             },
             {
               "name": "悬疑",
-              "count": 1946,
-              "total_count": 33847
+              "count": 1947,
+              "total_count": 33862
             },
             {
               "name": "神作",
               "count": 1568,
-              "total_count": 19779
+              "total_count": 19783
             },
             {
               "name": "打越鋼太郎",
@@ -5113,23 +5113,23 @@
             },
             {
               "name": "infinity",
-              "count": 1066,
-              "total_count": 2355
+              "count": 1067,
+              "total_count": 2357
             },
             {
               "name": "科幻",
               "count": 1024,
-              "total_count": 9979
+              "total_count": 9980
             },
             {
               "name": "打越刚太郎",
-              "count": 924,
-              "total_count": 2192
+              "count": 925,
+              "total_count": 2195
             },
             {
               "name": "AVG",
               "count": 771,
-              "total_count": 73643
+              "total_count": 73661
             }
           ],
           "score": 9,
@@ -5137,7 +5137,7 @@
           "id": 1126,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 17561,
+          "collection_total": 17563,
           "rank": 7
         },
         "subject_id": 1126,
@@ -5224,7 +5224,7 @@
           "eps": 0,
           "volumes": 0,
           "collection_total": 185,
-          "rank": 10820
+          "rank": 10823
         },
         "subject_id": 281426,
         "vol_status": 0,
@@ -5261,17 +5261,17 @@
             {
               "name": "开放世界",
               "count": 875,
-              "total_count": 10421
+              "total_count": 10426
             },
             {
               "name": "手游",
               "count": 872,
-              "total_count": 32045
+              "total_count": 32044
             },
             {
               "name": "国产",
-              "count": 656,
-              "total_count": 37139
+              "count": 657,
+              "total_count": 37156
             },
             {
               "name": "米哈游",
@@ -5286,7 +5286,7 @@
             {
               "name": "PC",
               "count": 333,
-              "total_count": 331907
+              "total_count": 332008
             },
             {
               "name": "缝合怪",
@@ -5301,7 +5301,7 @@
             {
               "name": "RPG",
               "count": 193,
-              "total_count": 96201
+              "total_count": 96225
             }
           ],
           "score": 5.2,
@@ -5309,8 +5309,8 @@
           "id": 284157,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 6432,
-          "rank": 10853
+          "collection_total": 6435,
+          "rank": 10856
         },
         "subject_id": 284157,
         "vol_status": 0,
@@ -5347,12 +5347,12 @@
             {
               "name": "Galgame",
               "count": 771,
-              "total_count": 468346
+              "total_count": 468496
             },
             {
               "name": "废萌",
               "count": 375,
-              "total_count": 25158
+              "total_count": 25166
             },
             {
               "name": "夏和小",
@@ -5367,7 +5367,7 @@
             {
               "name": "2023",
               "count": 188,
-              "total_count": 8065
+              "total_count": 8071
             },
             {
               "name": "长谷川育美",
@@ -5377,7 +5377,7 @@
             {
               "name": "遥そら",
               "count": 129,
-              "total_count": 2555
+              "total_count": 2556
             },
             {
               "name": "田口宏子",
@@ -5387,7 +5387,7 @@
             {
               "name": "PC",
               "count": 93,
-              "total_count": 331891
+              "total_count": 332005
             }
           ],
           "score": 5.8,
@@ -5395,8 +5395,8 @@
           "id": 409483,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 4499,
-          "rank": 10136
+          "collection_total": 4503,
+          "rank": 10145
         },
         "subject_id": 409483,
         "vol_status": 0,
@@ -5431,7 +5431,7 @@
             {
               "name": "Galgame",
               "count": 1171,
-              "total_count": 468346
+              "total_count": 468496
             },
             {
               "name": "AKABEiSOFT2",
@@ -5476,7 +5476,7 @@
             {
               "name": "PC",
               "count": 151,
-              "total_count": 331891
+              "total_count": 332008
             }
           ],
           "score": 8.1,
@@ -5485,7 +5485,7 @@
           "eps": 0,
           "volumes": 0,
           "collection_total": 7017,
-          "rank": 336
+          "rank": 337
         },
         "subject_id": 1124,
         "vol_status": 0,
@@ -5518,23 +5518,23 @@
           "tags": [
             {
               "name": "虚淵玄",
-              "count": 2397,
-              "total_count": 3024
+              "count": 2399,
+              "total_count": 3026
             },
             {
               "name": "Nitro+",
-              "count": 2046,
-              "total_count": 11874
+              "count": 2047,
+              "total_count": 11876
             },
             {
               "name": "Galgame",
               "count": 1881,
-              "total_count": 468366
+              "total_count": 468497
             },
             {
               "name": "猎奇",
-              "count": 1759,
-              "total_count": 19395
+              "count": 1761,
+              "total_count": 19400
             },
             {
               "name": "沙耶之歌",
@@ -5559,7 +5559,7 @@
             {
               "name": "PC",
               "count": 463,
-              "total_count": 331914
+              "total_count": 332005
             },
             {
               "name": "果冻",
@@ -5572,8 +5572,8 @@
           "id": 851,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 12413,
-          "rank": 1338
+          "collection_total": 12418,
+          "rank": 1343
         },
         "subject_id": 851,
         "vol_status": 0,
@@ -5605,7 +5605,7 @@
             {
               "name": "Galgame",
               "count": 1577,
-              "total_count": 468278
+              "total_count": 468499
             },
             {
               "name": "G线上的魔王",
@@ -5620,12 +5620,12 @@
             {
               "name": "推理",
               "count": 711,
-              "total_count": 18888
+              "total_count": 18896
             },
             {
               "name": "悬疑",
               "count": 604,
-              "total_count": 33844
+              "total_count": 33862
             },
             {
               "name": "るーすぼーい",
@@ -5640,7 +5640,7 @@
             {
               "name": "神作",
               "count": 285,
-              "total_count": 19777
+              "total_count": 19783
             },
             {
               "name": "魔王",
@@ -5650,7 +5650,7 @@
             {
               "name": "PC",
               "count": 194,
-              "total_count": 331860
+              "total_count": 332009
             }
           ],
           "score": 7.8,
@@ -5658,7 +5658,7 @@
           "id": 1385,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 8817,
+          "collection_total": 8819,
           "rank": 650
         },
         "subject_id": 1385,
@@ -5693,27 +5693,27 @@
             {
               "name": "竜騎士07",
               "count": 372,
-              "total_count": 4315
+              "total_count": 4316
             },
             {
               "name": "Galgame",
               "count": 336,
-              "total_count": 468364
+              "total_count": 468496
             },
             {
               "name": "推理",
               "count": 281,
-              "total_count": 18890
+              "total_count": 18896
             },
             {
               "name": "悬疑",
               "count": 254,
-              "total_count": 33847
+              "total_count": 33862
             },
             {
               "name": "AVG",
               "count": 194,
-              "total_count": 73642
+              "total_count": 73663
             },
             {
               "name": "龙骑士07",
@@ -5723,7 +5723,7 @@
             {
               "name": "神作",
               "count": 116,
-              "total_count": 19779
+              "total_count": 19783
             },
             {
               "name": "07th-expansion",
@@ -5733,12 +5733,12 @@
             {
               "name": "奇幻",
               "count": 101,
-              "total_count": 4301
+              "total_count": 4303
             },
             {
               "name": "2021",
               "count": 38,
-              "total_count": 8048
+              "total_count": 8049
             }
           ],
           "score": 8.8,
@@ -5746,7 +5746,7 @@
           "id": 328585,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 3596,
+          "collection_total": 3597,
           "rank": 24
         },
         "subject_id": 328585,
@@ -5782,7 +5782,7 @@
             {
               "name": "key",
               "count": 2631,
-              "total_count": 20607
+              "total_count": 20613
             },
             {
               "name": "CLANNAD",
@@ -5791,13 +5791,13 @@
             },
             {
               "name": "Galgame",
-              "count": 1931,
-              "total_count": 468344
+              "count": 1932,
+              "total_count": 468495
             },
             {
               "name": "麻枝准",
               "count": 1845,
-              "total_count": 9418
+              "total_count": 9422
             },
             {
               "name": "催泪弹",
@@ -5835,7 +5835,7 @@
           "id": 13,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 13209,
+          "collection_total": 13210,
           "rank": 15
         },
         "subject_id": 13,
@@ -5874,13 +5874,13 @@
             },
             {
               "name": "Galgame",
-              "count": 2136,
-              "total_count": 468382
+              "count": 2138,
+              "total_count": 468496
             },
             {
               "name": "leaf",
               "count": 1564,
-              "total_count": 7570
+              "total_count": 7572
             },
             {
               "name": "三角恋",
@@ -5895,7 +5895,7 @@
             {
               "name": "神作",
               "count": 859,
-              "total_count": 19779
+              "total_count": 19783
             },
             {
               "name": "脱宅神作",
@@ -5910,20 +5910,20 @@
             {
               "name": "PC",
               "count": 411,
-              "total_count": 331923
+              "total_count": 332005
             },
             {
               "name": "GAL",
               "count": 349,
-              "total_count": 48110
+              "total_count": 48115
             }
           ],
-          "score": 9.1,
+          "score": 9,
           "type": 4,
           "id": 22290,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 12874,
+          "collection_total": 12879,
           "rank": 6
         },
         "subject_id": 22290,
@@ -5962,12 +5962,12 @@
             {
               "name": "SCA-自",
               "count": 1343,
-              "total_count": 7803
+              "total_count": 7804
             },
             {
               "name": "Galgame",
               "count": 1294,
-              "total_count": 468354
+              "total_count": 468499
             },
             {
               "name": "枕",
@@ -5982,7 +5982,7 @@
             {
               "name": "狗神煌",
               "count": 625,
-              "total_count": 3360
+              "total_count": 3362
             },
             {
               "name": "松本文紀",
@@ -5997,12 +5997,12 @@
             {
               "name": "新岛夕",
               "count": 182,
-              "total_count": 4080
+              "total_count": 4082
             },
             {
               "name": "PC",
               "count": 169,
-              "total_count": 331898
+              "total_count": 332009
             },
             {
               "name": "十年起步最高终止",
@@ -6015,7 +6015,7 @@
           "id": 220921,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 7956,
+          "collection_total": 7958,
           "rank": 311
         },
         "subject_id": 220921,
@@ -6102,8 +6102,8 @@
           "id": 402654,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 3026,
-          "rank": 10161
+          "collection_total": 3027,
+          "rank": 10168
         },
         "subject_id": 402654,
         "vol_status": 0,
@@ -6140,8 +6140,8 @@
             },
             {
               "name": "Galgame",
-              "count": 788,
-              "total_count": 468285
+              "count": 789,
+              "total_count": 468481
             },
             {
               "name": "Lair-soft",
@@ -6171,17 +6171,17 @@
             {
               "name": "妹控",
               "count": 240,
-              "total_count": 9470
+              "total_count": 9472
             },
             {
               "name": "Liar-soft",
               "count": 214,
-              "total_count": 3235
+              "total_count": 3236
             },
             {
               "name": "PC",
               "count": 147,
-              "total_count": 331863
+              "total_count": 331984
             }
           ],
           "score": 8.2,
@@ -6189,7 +6189,7 @@
           "id": 1012,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 5903,
+          "collection_total": 5904,
           "rank": 232
         },
         "subject_id": 1012,
@@ -6229,17 +6229,17 @@
             {
               "name": "Galgame",
               "count": 1989,
-              "total_count": 468354
+              "total_count": 468496
             },
             {
               "name": "废萌",
               "count": 1167,
-              "total_count": 25158
+              "total_count": 25166
             },
             {
               "name": "桐谷華",
               "count": 924,
-              "total_count": 2472
+              "total_count": 2473
             },
             {
               "name": "ゆずソフト",
@@ -6254,7 +6254,7 @@
             {
               "name": "纯爱",
               "count": 346,
-              "total_count": 31856
+              "total_count": 31862
             },
             {
               "name": "甜作",
@@ -6264,7 +6264,7 @@
             {
               "name": "PC",
               "count": 295,
-              "total_count": 331898
+              "total_count": 332008
             },
             {
               "name": "遥そら",
@@ -6277,8 +6277,8 @@
           "id": 113290,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 10002,
-          "rank": 3020
+          "collection_total": 10006,
+          "rank": 3024
         },
         "subject_id": 113290,
         "vol_status": 0,
@@ -6319,12 +6319,12 @@
             {
               "name": "Galgame",
               "count": 2529,
-              "total_count": 468354
+              "total_count": 468496
             },
             {
               "name": "废萌",
               "count": 1676,
-              "total_count": 25158
+              "total_count": 25166
             },
             {
               "name": "桐谷华",
@@ -6354,12 +6354,12 @@
             {
               "name": "小鸟居夕花",
               "count": 345,
-              "total_count": 886
+              "total_count": 887
             },
             {
               "name": "PC",
               "count": 329,
-              "total_count": 331898
+              "total_count": 332005
             }
           ],
           "score": 6.8,
@@ -6367,8 +6367,8 @@
           "id": 172612,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 12158,
-          "rank": 4917
+          "collection_total": 12161,
+          "rank": 4918
         },
         "subject_id": 172612,
         "vol_status": 0,
@@ -6403,13 +6403,13 @@
           "tags": [
             {
               "name": "Galgame",
-              "count": 2656,
-              "total_count": 468366
+              "count": 2657,
+              "total_count": 468499
             },
             {
               "name": "AUGUST",
-              "count": 2223,
-              "total_count": 5747
+              "count": 2224,
+              "total_count": 5749
             },
             {
               "name": "八月社",
@@ -6434,12 +6434,12 @@
             {
               "name": "PC",
               "count": 507,
-              "total_count": 331910
+              "total_count": 332009
             },
             {
               "name": "GAL",
               "count": 372,
-              "total_count": 48108
+              "total_count": 48115
             },
             {
               "name": "2011",
@@ -6449,7 +6449,7 @@
             {
               "name": "ADV",
               "count": 263,
-              "total_count": 53471
+              "total_count": 53491
             }
           ],
           "score": 8.3,
@@ -6457,7 +6457,7 @@
           "id": 12280,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 14680,
+          "collection_total": 14686,
           "rank": 149
         },
         "subject_id": 12280,
@@ -6492,7 +6492,7 @@
             {
               "name": "Galgame",
               "count": 1016,
-              "total_count": 468384
+              "total_count": 468466
             },
             {
               "name": "Navel",
@@ -6502,7 +6502,7 @@
             {
               "name": "伪娘",
               "count": 673,
-              "total_count": 9917
+              "total_count": 9920
             },
             {
               "name": "妹控",
@@ -6517,7 +6517,7 @@
             {
               "name": "妹",
               "count": 289,
-              "total_count": 21341
+              "total_count": 21347
             },
             {
               "name": "西又葵",
@@ -6537,7 +6537,7 @@
             {
               "name": "FD",
               "count": 144,
-              "total_count": 13709
+              "total_count": 13716
             }
           ],
           "score": 7.9,
@@ -6579,27 +6579,27 @@
             {
               "name": "Galgame",
               "count": 515,
-              "total_count": 468280
+              "total_count": 468451
             },
             {
               "name": "Navel",
               "count": 509,
-              "total_count": 5093
+              "total_count": 5097
             },
             {
               "name": "伪娘",
               "count": 384,
-              "total_count": 9915
+              "total_count": 9920
             },
             {
               "name": "女装",
               "count": 241,
-              "total_count": 4972
+              "total_count": 4973
             },
             {
               "name": "西又葵",
               "count": 136,
-              "total_count": 1643
+              "total_count": 1645
             },
             {
               "name": "月に寄りそう乙女の作法",
@@ -6614,17 +6614,17 @@
             {
               "name": "GAL",
               "count": 74,
-              "total_count": 48107
+              "total_count": 48113
             },
             {
               "name": "2014",
               "count": 68,
-              "total_count": 6499
+              "total_count": 6502
             },
             {
               "name": "PC",
               "count": 62,
-              "total_count": 331860
+              "total_count": 331972
             }
           ],
           "score": 6.7,
@@ -6633,7 +6633,7 @@
           "eps": 0,
           "volumes": 0,
           "collection_total": 3063,
-          "rank": 5373
+          "rank": 5374
         },
         "subject_id": 105074,
         "vol_status": 0,
@@ -6670,7 +6670,7 @@
             {
               "name": "Galgame",
               "count": 1797,
-              "total_count": 468383
+              "total_count": 468455
             },
             {
               "name": "Navel",
@@ -6680,7 +6680,7 @@
             {
               "name": "伪娘",
               "count": 1389,
-              "total_count": 9917
+              "total_count": 9920
             },
             {
               "name": "女装",
@@ -6715,7 +6715,7 @@
             {
               "name": "大小姐",
               "count": 295,
-              "total_count": 1259
+              "total_count": 1260
             }
           ],
           "score": 7.6,
@@ -6723,7 +6723,7 @@
           "id": 44123,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 9572,
+          "collection_total": 9574,
           "rank": 1025
         },
         "subject_id": 44123,
@@ -6762,18 +6762,18 @@
           "tags": [
             {
               "name": "Galgame",
-              "count": 3314,
-              "total_count": 468366
+              "count": 3315,
+              "total_count": 468496
             },
             {
               "name": "电波",
               "count": 2482,
-              "total_count": 8808
+              "total_count": 8809
             },
             {
               "name": "哲学",
               "count": 2073,
-              "total_count": 5154
+              "total_count": 5155
             },
             {
               "name": "狂气",
@@ -6783,12 +6783,12 @@
             {
               "name": "SCA-自",
               "count": 1664,
-              "total_count": 7803
+              "total_count": 7804
             },
             {
               "name": "神作",
               "count": 1245,
-              "total_count": 19779
+              "total_count": 19783
             },
             {
               "name": "ケロＱ",
@@ -6816,7 +6816,7 @@
           "id": 4639,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 16356,
+          "collection_total": 16360,
           "rank": 40
         },
         "subject_id": 4639,
@@ -6846,13 +6846,13 @@
           "tags": [
             {
               "name": "Galgame",
-              "count": 2830,
-              "total_count": 468337
+              "count": 2832,
+              "total_count": 468499
             },
             {
               "name": "SCA-自",
-              "count": 2348,
-              "total_count": 7803
+              "count": 2349,
+              "total_count": 7804
             },
             {
               "name": "枕",
@@ -6861,28 +6861,28 @@
             },
             {
               "name": "樱之诗",
-              "count": 1319,
-              "total_count": 1356
+              "count": 1321,
+              "total_count": 1357
             },
             {
               "name": "狗神煌",
-              "count": 1207,
-              "total_count": 3360
+              "count": 1209,
+              "total_count": 3362
             },
             {
               "name": "神作",
               "count": 735,
-              "total_count": 19778
+              "total_count": 19783
             },
             {
               "name": "－櫻の森の上を舞う－",
-              "count": 709,
+              "count": 710,
               "total_count": 720
             },
             {
               "name": "艺术",
-              "count": 537,
-              "total_count": 1230
+              "count": 538,
+              "total_count": 1231
             },
             {
               "name": "有生之年",
@@ -6900,7 +6900,7 @@
           "id": 22423,
           "eps": 0,
           "volumes": 0,
-          "collection_total": 14371,
+          "collection_total": 14374,
           "rank": 29
         },
         "subject_id": 22423,
@@ -6936,32 +6936,32 @@
             {
               "name": "原创",
               "count": 458,
-              "total_count": 645120
+              "total_count": 645675
             },
             {
               "name": "2025年7月",
               "count": 351,
-              "total_count": 39644
+              "total_count": 39659
             },
             {
               "name": "柿本広大",
               "count": 320,
-              "total_count": 1192
+              "total_count": 1194
             },
             {
               "name": "TV",
               "count": 273,
-              "total_count": 1465822
+              "total_count": 1467199
             },
             {
               "name": "音乐",
               "count": 240,
-              "total_count": 107590
+              "total_count": 107699
             },
             {
               "name": "2025",
               "count": 222,
-              "total_count": 76261
+              "total_count": 76342
             },
             {
               "name": "神椿",
@@ -6971,17 +6971,17 @@
             {
               "name": "日本",
               "count": 148,
-              "total_count": 327088
+              "total_count": 327949
             },
             {
               "name": "无法预测的命运之舞台",
               "count": 135,
-              "total_count": 11857
+              "total_count": 11865
             },
             {
               "name": "SMDE",
               "count": 122,
-              "total_count": 253
+              "total_count": 255
             }
           ],
           "score": 3,
@@ -7019,53 +7019,53 @@
           "tags": [
             {
               "name": "异世界",
-              "count": 1203,
-              "total_count": 280083
+              "count": 1206,
+              "total_count": 280250
             },
             {
               "name": "2026年7月",
-              "count": 852,
-              "total_count": 31406
+              "count": 853,
+              "total_count": 31453
             },
             {
               "name": "奇幻",
-              "count": 837,
-              "total_count": 504881
+              "count": 839,
+              "total_count": 505196
             },
             {
               "name": "WHITEFOX",
-              "count": 792,
-              "total_count": 35008
+              "count": 793,
+              "total_count": 35014
             },
             {
               "name": "战斗",
               "count": 782,
-              "total_count": 501855
+              "total_count": 502202
             },
             {
               "name": "TV",
-              "count": 714,
-              "total_count": 1466706
+              "count": 716,
+              "total_count": 1467201
             },
             {
               "name": "轻小说改",
-              "count": 639,
-              "total_count": 516726
+              "count": 640,
+              "total_count": 516943
             },
             {
               "name": "冒险",
-              "count": 516,
-              "total_count": 58843
+              "count": 517,
+              "total_count": 58864
             },
             {
               "name": "轮回",
               "count": 456,
-              "total_count": 18153
+              "total_count": 18160
             },
             {
               "name": "小说改",
-              "count": 443,
-              "total_count": 172271
+              "count": 444,
+              "total_count": 172401
             }
           ],
           "score": 7.2,
@@ -7073,8 +7073,8 @@
           "id": 633836,
           "eps": 8,
           "volumes": 0,
-          "collection_total": 14778,
-          "rank": 1951
+          "collection_total": 14792,
+          "rank": 1949
         },
         "subject_id": 633836,
         "vol_status": 0,
@@ -7103,33 +7103,33 @@
           "tags": [
             {
               "name": "里番",
-              "count": 256,
-              "total_count": 322611
+              "count": 257,
+              "total_count": 322670
             },
             {
               "name": "漫画改",
               "count": 175,
-              "total_count": 907781
+              "total_count": 908174
             },
             {
               "name": "泡面番",
               "count": 167,
-              "total_count": 159206
+              "total_count": 159278
             },
             {
               "name": "2026年10月",
               "count": 166,
-              "total_count": 16895
+              "total_count": 17045
             },
             {
               "name": "TV",
               "count": 138,
-              "total_count": 1466734
+              "total_count": 1467204
             },
             {
               "name": "2026",
-              "count": 114,
-              "total_count": 61792
+              "count": 115,
+              "total_count": 62055
             },
             {
               "name": "雪女",
@@ -7139,26 +7139,26 @@
             {
               "name": "僧侣档",
               "count": 96,
-              "total_count": 2488
+              "total_count": 2490
             },
             {
               "name": "日本",
               "count": 78,
-              "total_count": 327670
+              "total_count": 327950
             },
             {
               "name": "后宫",
               "count": 71,
-              "total_count": 316689
+              "total_count": 316815
             }
           ],
-          "score": 5.3,
+          "score": 5.2,
           "type": 2,
           "id": 656083,
           "eps": 8,
           "volumes": 0,
-          "collection_total": 4174,
-          "rank": 9646
+          "collection_total": 4191,
+          "rank": 9669
         },
         "subject_id": 656083,
         "vol_status": 0,
@@ -7187,53 +7187,53 @@
           "tags": [
             {
               "name": "BanGDream",
-              "count": 8226,
-              "total_count": 21769
+              "count": 8229,
+              "total_count": 21786
             },
             {
               "name": "原创",
-              "count": 7619,
-              "total_count": 645483
+              "count": 7621,
+              "total_count": 645696
             },
             {
               "name": "音乐",
               "count": 6989,
-              "total_count": 107662
+              "total_count": 107709
             },
             {
               "name": "百合",
               "count": 6144,
-              "total_count": 420310
+              "total_count": 420460
             },
             {
               "name": "扭曲",
               "count": 5602,
-              "total_count": 12456
+              "total_count": 12463
             },
             {
               "name": "2023年7月",
-              "count": 3613,
-              "total_count": 28597
+              "count": 3615,
+              "total_count": 28605
             },
             {
               "name": "乐队",
-              "count": 3196,
-              "total_count": 24532
+              "count": 3198,
+              "total_count": 24554
             },
             {
               "name": "偶像",
               "count": 3040,
-              "total_count": 73662
+              "total_count": 73674
             },
             {
               "name": "TV",
               "count": 2968,
-              "total_count": 1466730
+              "total_count": 1467212
             },
             {
               "name": "3D",
               "count": 2615,
-              "total_count": 52497
+              "total_count": 52512
             }
           ],
           "score": 7.9,
@@ -7241,8 +7241,8 @@
           "id": 428735,
           "eps": 13,
           "volumes": 0,
-          "collection_total": 60360,
-          "rank": 284
+          "collection_total": 60386,
+          "rank": 285
         },
         "subject_id": 428735,
         "vol_status": 0,
@@ -7271,53 +7271,53 @@
           "tags": [
             {
               "name": "异世界",
-              "count": 1719,
-              "total_count": 280075
+              "count": 1720,
+              "total_count": 280245
             },
             {
               "name": "奇幻",
-              "count": 1276,
-              "total_count": 504874
+              "count": 1277,
+              "total_count": 505188
             },
             {
               "name": "2026年4月",
               "count": 1142,
-              "total_count": 26982
+              "total_count": 26996
             },
             {
               "name": "战斗",
               "count": 1056,
-              "total_count": 501849
+              "total_count": 502183
             },
             {
               "name": "WHITEFOX",
               "count": 1007,
-              "total_count": 35008
+              "total_count": 35013
             },
             {
               "name": "TV",
-              "count": 955,
-              "total_count": 1466695
+              "count": 956,
+              "total_count": 1467171
             },
             {
               "name": "轻小说改",
               "count": 898,
-              "total_count": 516726
+              "total_count": 516938
             },
             {
               "name": "小说改",
               "count": 663,
-              "total_count": 172270
+              "total_count": 172390
             },
             {
               "name": "冒险",
               "count": 643,
-              "total_count": 58842
+              "total_count": 58863
             },
             {
               "name": "轮回",
               "count": 617,
-              "total_count": 18153
+              "total_count": 18160
             }
           ],
           "score": 7.7,
@@ -7325,7 +7325,7 @@
           "id": 547888,
           "eps": 11,
           "volumes": 0,
-          "collection_total": 20580,
+          "collection_total": 20599,
           "rank": 539
         },
         "subject_id": 547888,
@@ -7361,7 +7361,7 @@
             {
               "name": "漫画改",
               "count": 2201,
-              "total_count": 907776
+              "total_count": 908165
             },
             {
               "name": "2014年7月",
@@ -7370,13 +7370,13 @@
             },
             {
               "name": "战斗",
-              "count": 1824,
-              "total_count": 501862
+              "count": 1825,
+              "total_count": 502199
             },
             {
               "name": "TV",
               "count": 1552,
-              "total_count": 1466727
+              "total_count": 1467201
             },
             {
               "name": "StudioPierrot",
@@ -7386,22 +7386,22 @@
             {
               "name": "奇幻",
               "count": 977,
-              "total_count": 504893
+              "total_count": 505194
             },
             {
               "name": "2014",
-              "count": 865,
-              "total_count": 73461
+              "count": 864,
+              "total_count": 73403
             },
             {
               "name": "漫改",
               "count": 789,
-              "total_count": 375347
+              "total_count": 375463
             },
             {
               "name": "花泽香菜",
               "count": 677,
-              "total_count": 43730
+              "total_count": 43732
             }
           ],
           "score": 6.8,
@@ -7409,8 +7409,8 @@
           "id": 93714,
           "eps": 12,
           "volumes": 0,
-          "collection_total": 31354,
-          "rank": 3658
+          "collection_total": 31366,
+          "rank": 3657
         },
         "subject_id": 93714,
         "vol_status": 0,
@@ -7441,53 +7441,53 @@
           "tags": [
             {
               "name": "GAL改",
-              "count": 2886,
-              "total_count": 80654
+              "count": 2887,
+              "total_count": 80683
             },
             {
               "name": "key",
               "count": 2357,
-              "total_count": 47921
+              "total_count": 47923
             },
             {
               "name": "恋爱",
               "count": 2224,
-              "total_count": 596396
+              "total_count": 596866
             },
             {
               "name": "2025年4月",
               "count": 1733,
-              "total_count": 34232
+              "total_count": 34230
             },
             {
               "name": "游戏改",
               "count": 1535,
-              "total_count": 169268
+              "total_count": 169309
             },
             {
               "name": "TV",
               "count": 1519,
-              "total_count": 1466679
+              "total_count": 1467200
             },
             {
               "name": "Feel.",
               "count": 1294,
-              "total_count": 20878
+              "total_count": 20888
             },
             {
               "name": "麻枝准",
               "count": 1107,
-              "total_count": 23794
+              "total_count": 23796
             },
             {
               "name": "治愈",
               "count": 1026,
-              "total_count": 313075
+              "total_count": 313228
             },
             {
               "name": "日本",
               "count": 796,
-              "total_count": 327624
+              "total_count": 327949
             }
           ],
           "score": 7.2,
@@ -7495,8 +7495,8 @@
           "id": 363957,
           "eps": 26,
           "volumes": 0,
-          "collection_total": 29414,
-          "rank": 1983
+          "collection_total": 29418,
+          "rank": 1982
         },
         "subject_id": 363957,
         "vol_status": 0,
@@ -7528,38 +7528,38 @@
           "tags": [
             {
               "name": "后宫",
-              "count": 1057,
-              "total_count": 316665
+              "count": 1058,
+              "total_count": 316819
             },
             {
               "name": "轻小说改",
-              "count": 780,
-              "total_count": 516683
+              "count": 781,
+              "total_count": 516947
             },
             {
               "name": "约会大作战",
               "count": 692,
-              "total_count": 9646
+              "total_count": 9651
             },
             {
               "name": "恋爱",
-              "count": 672,
-              "total_count": 596370
+              "count": 673,
+              "total_count": 596870
             },
             {
               "name": "2024年4月",
-              "count": 636,
-              "total_count": 36667
+              "count": 637,
+              "total_count": 36678
             },
             {
               "name": "战斗",
-              "count": 539,
-              "total_count": 501811
+              "count": 540,
+              "total_count": 502213
             },
             {
               "name": "TV",
               "count": 516,
-              "total_count": 1466667
+              "total_count": 1467211
             },
             {
               "name": "GeekToys",
@@ -7569,12 +7569,12 @@
             {
               "name": "2024",
               "count": 289,
-              "total_count": 74249
+              "total_count": 74266
             },
             {
               "name": "轻改",
               "count": 251,
-              "total_count": 158186
+              "total_count": 158243
             }
           ],
           "score": 6.6,
@@ -7582,7 +7582,7 @@
           "id": 389466,
           "eps": 12,
           "volumes": 0,
-          "collection_total": 10921,
+          "collection_total": 10924,
           "rank": 4748
         },
         "subject_id": 389466,
@@ -7617,38 +7617,38 @@
           "tags": [
             {
               "name": "催泪",
-              "count": 2842,
-              "total_count": 62379
+              "count": 2844,
+              "total_count": 62396
             },
             {
               "name": "原创",
-              "count": 2712,
-              "total_count": 645439
+              "count": 2713,
+              "total_count": 645658
             },
             {
               "name": "恋爱",
-              "count": 2568,
-              "total_count": 596409
+              "count": 2569,
+              "total_count": 596828
             },
             {
               "name": "动画工房",
               "count": 2562,
-              "total_count": 65438
+              "total_count": 65461
             },
             {
               "name": "2015年4月",
               "count": 1687,
-              "total_count": 27171
+              "total_count": 27172
             },
             {
               "name": "科幻",
-              "count": 1636,
-              "total_count": 265766
+              "count": 1637,
+              "total_count": 265942
             },
             {
               "name": "TV",
               "count": 1351,
-              "total_count": 1466685
+              "total_count": 1467127
             },
             {
               "name": "可塑性记忆",
@@ -7657,8 +7657,8 @@
             },
             {
               "name": "2015",
-              "count": 846,
-              "total_count": 71223
+              "count": 845,
+              "total_count": 71183
             },
             {
               "name": "林直孝",
@@ -7671,8 +7671,8 @@
           "id": 114685,
           "eps": 13,
           "volumes": 0,
-          "collection_total": 31107,
-          "rank": 2525
+          "collection_total": 31123,
+          "rank": 2526
         },
         "subject_id": 114685,
         "vol_status": 0,
@@ -7705,17 +7705,17 @@
             {
               "name": "2023年10月",
               "count": 1913,
-              "total_count": 38251
+              "total_count": 38254
             },
             {
               "name": "原创",
               "count": 1671,
-              "total_count": 645440
+              "total_count": 645619
             },
             {
               "name": "TV",
               "count": 1362,
-              "total_count": 1466686
+              "total_count": 1467053
             },
             {
               "name": "galgame",
@@ -7725,7 +7725,7 @@
             {
               "name": "漫画改",
               "count": 1000,
-              "total_count": 907686
+              "total_count": 908074
             },
             {
               "name": "st.SILVER",
@@ -7735,7 +7735,7 @@
             {
               "name": "穿越",
               "count": 678,
-              "total_count": 67310
+              "total_count": 67325
             },
             {
               "name": "GALGAME科普",
@@ -7745,12 +7745,12 @@
             {
               "name": "2023",
               "count": 629,
-              "total_count": 84078
+              "total_count": 84085
             },
             {
               "name": "科普",
               "count": 481,
-              "total_count": 13254
+              "total_count": 13251
             }
           ],
           "score": 5.5,
@@ -7758,8 +7758,8 @@
           "id": 413741,
           "eps": 13,
           "volumes": 0,
-          "collection_total": 16801,
-          "rank": 9455
+          "collection_total": 16803,
+          "rank": 9454
         },
         "subject_id": 413741,
         "vol_status": 0,
@@ -9620,6 +9620,11 @@
       },
       {
         "date": "2026-12-25",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-26",
         "level": 0,
         "count": 0
       }
